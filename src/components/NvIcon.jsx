@@ -11,7 +11,7 @@ import {
   TbLogout, TbMail, TbMapPin, TbMenu2, TbMessageCircle, TbMilk, TbNotes, TbPencil, TbPepper,
   TbPhone, TbPlus, TbRefresh, TbSalad, TbSchool, TbSearch, TbSend, TbShoppingBag, TbSnowflake,
   TbSoup, TbStethoscope, TbSun, TbToolsKitchen2, TbTractor, TbUser, TbWalk, TbWheat, TbWorld,
-  TbX, TbYoga, TbZzz,
+  TbVideo, TbX, TbYoga, TbZzz,
 } from "react-icons/tb";
 import "./nvIcon.css";
 
@@ -28,7 +28,7 @@ const ICONS = {
   salad: TbSalad, school: TbSchool, search: TbSearch, send: TbSend, bag: TbShoppingBag,
   snowflake: TbSnowflake, soup: TbSoup, stethoscope: TbStethoscope, sun: TbSun,
   food: TbToolsKitchen2, tractor: TbTractor, user: TbUser, walk: TbWalk, wheat: TbWheat,
-  world: TbWorld, x: TbX, yoga: TbYoga, sleep: TbZzz,
+  video: TbVideo, world: TbWorld, x: TbX, yoga: TbYoga, sleep: TbZzz,
 };
 
 export default function NvIcon({ n, size, className = "" }) {

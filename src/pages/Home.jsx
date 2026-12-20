@@ -11,6 +11,7 @@ import {
   clinics,
   todaysClinic,
   whatsappLink,
+  ONLINE_CONSULT,
 } from "../data/clinics.js";
 import { ClinicCard, DoctorsStrip } from "./ClinicPage.jsx";
 import Therapies from "../components/Therapies.jsx";
@@ -76,8 +77,11 @@ export default function Home() {
 
           <div className="home-hero-actions">
             <Link className="clinic-btn clinic-btn-book" to="/appointment">
-              <NvIcon n="calendar" /> ऑनलाइन अपॉइंटमेंट बुक करें
+              <NvIcon n="calendar" /> क्लिनिक OPD अपॉइंटमेंट बुक करें
             </Link>
+            <a className="clinic-btn clinic-btn-consult" href={ONLINE_CONSULT.url} target="_blank" rel="noopener noreferrer">
+              <NvIcon n="video" /> {ONLINE_CONSULT.hi} · ₹{ONLINE_CONSULT.fee}
+            </a>
             <a
               className="clinic-btn clinic-btn-wa"
               href={whatsappLink(today.phone, `${today.city} clinic`)}
