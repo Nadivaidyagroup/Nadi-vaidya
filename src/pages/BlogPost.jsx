@@ -12,6 +12,7 @@ import { todaysClinic, whatsappLink } from "../data/clinics.js";
 import "./clinic.css";
 import "./blog.css";
 import NvIcon from "../components/NvIcon.jsx";
+import BlogQuiz from "../components/BlogQuiz.jsx";
 
 // पुरानी साइट (Gurukul) के /blog/... लेख अब nadivaidya.com पर हैं
 const OLD_BLOG_URL = "https://nadivaidya.com/blogs/news-blogs";
@@ -157,6 +158,8 @@ export default function BlogPost() {
         <div className="blog-content" dangerouslySetInnerHTML={{ __html: post.content }} />
 
         <p className="blog-disclaimer">{t.disclaimer}</p>
+
+        <BlogQuiz slug={post.slug} />
 
         <div className="blog-cta">
           <div>

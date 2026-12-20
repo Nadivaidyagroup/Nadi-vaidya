@@ -44,6 +44,24 @@
    पहले font तैयार करें (इंटरनेट पर Google Fonts न मिले तब भी चले): `npm ci && npm i --no-save @fontsource/mukta@5 @fontsource/poppins@5`।
    फ़ोटो खोलकर देखें (हिंदी अक्षर ठीक दिख रहे हों, कुछ कटा न हो)। script "Hindi font NOT LOADED" कहे तो फ़ोटो न लगाएँ।
 8. **जाँच:** `python3 -I scripts/check-blog-seed.py <YYYY-MM-DD>-<slug>` → ✅ आना चाहिए। साथ में `npm ci && npm run build` (या पहले से node_modules हों तो केवल build) पास हो।
+8b. **लेख के नीचे का क्विज़ (5 सवाल) — owner, 20 Dec 2026:** हर लेख के नीचे ऐप-खाते वाला क्विज़ दिखता है
+   (₹2 हर सही जवाब, सिर्फ़ ऑनलाइन कंसल्टेशन में इस्तेमाल)। सवाल **Smart Health ऐप की repo** में रहते हैं, इस repo में नहीं
+   (जवाब सर्वर पर छिपे रहें):
+   - repo `Nadivaidyagroup/nadi-vaidya-smart-health-app` जोड़ें (add_repo, push) और clone करें।
+   - फ़ाइल `apps/api/seed/web-quiz/clinic/<slug>.json` (slug = लेख का slug, बिना तारीख़):
+     ```json
+     {"day": "<YYYY-MM-DD>", "questions": [
+       {"q": "सवाल", "o": ["सही या गलत 1", "2", "3", "4"], "a": <सही विकल्प का index 0–3>, "why": "एक पंक्ति — लेख के अनुसार क्यों"}
+     ]}
+     ```
+     ठीक **5 सवाल**, हर सवाल में ठीक **4 विकल्प**; सही जवाब की जगह (a) बदलती रहे (हमेशा पहला नहीं)।
+   - सवाल **सिर्फ़ उसी लेख की बातों से**: आयुर्वेदिक नाम, मुख्य दोष, क्या खाएँ/न खाएँ, दिनचर्या/योग, कब डॉक्टर को दिखाएँ।
+     कोई दावा, दवा की मात्रा या नया तथ्य नहीं; गलत विकल्प साफ़ गलत हों पर बेतुके नहीं। सरल हिंदी।
+   - जाँच: `python3 -I -c "import json,sys; d=json.load(open(sys.argv[1])); q=d['questions']; assert len(q)==5 and all(len(x['o'])==4 and 0<=x['a']<=3 and x['q'] and x['why'] for x in q); print('ok')" <फ़ाइल>`
+   - उस repo में commit करें (`Web quiz: clinic <slug>`, author `Nadi Vaidya Group <noreply@users.noreply.github.com>`) और
+     `git push origin HEAD:main` — Render 5–10 मिनट में API दोबारा चालू कर देता है और क्विज़ अपने-आप दिखने लगता है।
+   - उस repo तक पहुँच न मिले तो लेख फिर भी publish करें; अंत की रिपोर्ट में लिखें "क्विज़ के सवाल नहीं जुड़े" और
+     पाँचों सवाल वहीं लिख दें। जिस लेख का क्विज़ नहीं है, उसके नीचे क्विज़ अपने-आप छिपा रहता है।
 9. **topics.json** में उस विषय का `"done": "<YYYY-MM-DD>"` भरें।
 10. **Commit & push to `main`** (मालिक का स्थायी निर्देश — `main` पर push = वेबसाइट deploy):
     `git add -A && git commit -m "Blog: schedule <YYYY-MM-DD> 09:00 — <English title>"` फिर
