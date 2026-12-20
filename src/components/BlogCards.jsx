@@ -7,6 +7,7 @@ import axios from "axios";
 import { categoryOf, hindiDate } from "../data/blogCategories.js";
 import { BASE_LANG, blogText, langDate, postPath } from "../data/blogLanguages.js";
 import "../pages/blog.css";
+import NvIcon from "./NvIcon.jsx";
 
 export function BlogCard({ post }) {
   const cat = categoryOf(post.category);
@@ -18,7 +19,7 @@ export function BlogCard({ post }) {
         {post.image ? (
           <img src={post.image} alt={post.title} loading="lazy" />
         ) : (
-          <div className="blog-card-noimg" aria-hidden="true">🌿</div>
+          <div className="blog-card-noimg" aria-hidden="true"><NvIcon n="article" size={64} /></div>
         )}
       </div>
       <div className="blog-card-body">
@@ -29,7 +30,7 @@ export function BlogCard({ post }) {
         <span className="blog-card-meta">
           {hi ? hindiDate(post.created_at) : langDate(post.created_at, lang)} •{" "}
           <span className="blog-read">{blogText(lang).readMore}</span>
-          {post.langs?.length > 1 && <span className="blog-card-langs"> • 🌐 {post.langs.length}</span>}
+          {post.langs?.length > 1 && <span className="blog-card-langs"> • <NvIcon n="world" /> {post.langs.length}</span>}
         </span>
       </div>
     </Link>

@@ -2,6 +2,7 @@
 import { Link } from "react-router-dom";
 import { therapies } from "../data/therapies.js";
 import "./therapies.css";
+import NvIcon from "./NvIcon.jsx";
 
 export default function Therapies() {
   return (
@@ -41,7 +42,7 @@ export default function Therapies() {
             कौन-सी थेरेपी आपके लिए उपयुक्त है, यह नाड़ी परीक्षा के बाद वैद्य तय करते हैं।
           </p>
           <Link className="clinic-btn clinic-btn-book" to="/appointment">
-            📅 नाड़ी परीक्षा व थेरेपी के लिए अपॉइंटमेंट बुक करें
+            <NvIcon n="calendar" /> नाड़ी परीक्षा व थेरेपी के लिए अपॉइंटमेंट बुक करें
           </Link>
         </div>
       </div>

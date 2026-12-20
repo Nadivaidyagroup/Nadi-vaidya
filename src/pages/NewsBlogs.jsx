@@ -25,6 +25,7 @@ LOCAL BLOGS
 */
 
 import localBlogs from "../data/cleanBlogs.json";
+import NvIcon from "../components/NvIcon.jsx";
 
 export default function NewsBlogs() {
 
@@ -533,7 +534,7 @@ export default function NewsBlogs() {
 
                         <span>
 
-                          ✍{" "}
+                          <NvIcon n="pencil" />{" "}
 
                           {blog.author ||
                             "Nadi Vaidya"}
@@ -542,7 +543,7 @@ export default function NewsBlogs() {
 
                         <span>
 
-                          📅{" "}
+                          <NvIcon n="calendar" />{" "}
 
                           {blog.date
 

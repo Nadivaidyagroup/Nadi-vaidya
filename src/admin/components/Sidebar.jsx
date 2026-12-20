@@ -12,6 +12,8 @@ import {
 import axios from "axios";
 
 import "./sidebar.css";
+import { TbMenu2 } from "react-icons/tb";
+import NvIcon from "../../components/NvIcon.jsx";
 
 export default function Sidebar() {
 
@@ -147,7 +149,7 @@ export default function Sidebar() {
         aria-label="Toggle Sidebar"
       >
 
-        ☰
+        <TbMenu2 aria-hidden="true" />
 
       </button>
 
@@ -163,7 +165,7 @@ export default function Sidebar() {
 
             <div className="logo-circle">
 
-              🌿
+              <NvIcon n="stethoscope" size={52} />
 
             </div>
 
@@ -206,7 +208,7 @@ export default function Sidebar() {
             >
 
               <span className="nav-icon">
-                📊
+                <NvIcon n="chart-bar" />
               </span>
 
               Dashboard
@@ -222,7 +224,7 @@ export default function Sidebar() {
             >
 
               <span className="nav-icon">
-                📝
+                <NvIcon n="notes" />
               </span>
 
               Blogs
@@ -238,7 +240,7 @@ export default function Sidebar() {
             >
 
               <span className="nav-icon">
-                ➕
+                <NvIcon n="plus" />
               </span>
 
               Add Blog
@@ -253,7 +255,7 @@ export default function Sidebar() {
               }
             >
               <span className="nav-icon">
-                📅
+                <NvIcon n="calendar" />
               </span>
               Appointments
             </NavLink>
@@ -266,7 +268,7 @@ export default function Sidebar() {
               }
             >
               <span className="nav-icon">
-                📈
+                <NvIcon n="chart-line" />
               </span>
               Visitors
             </NavLink>
@@ -280,7 +282,7 @@ export default function Sidebar() {
             >
 
               <span className="nav-icon">
-                📩
+                <NvIcon n="inbox" />
               </span>
 
               Contact Forms
@@ -296,7 +298,7 @@ export default function Sidebar() {
             >
 
               <span className="nav-icon">
-                🌿
+                <NvIcon n="heartbeat" />
               </span>
 
               Nadi Forms
@@ -312,7 +314,7 @@ export default function Sidebar() {
             >
 
               <span className="nav-icon">
-                🧘
+                <NvIcon n="yoga" />
               </span>
 
               Dosha Forms
@@ -331,7 +333,7 @@ export default function Sidebar() {
             onClick={handleLogout}
           >
 
-            🚪 Logout
+            <NvIcon n="logout" /> Logout
 
           </button>
 

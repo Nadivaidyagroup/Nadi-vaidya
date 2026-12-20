@@ -11,6 +11,7 @@ import Sidebar from "../components/Sidebar";
 
 
 import "./dashboard.css";
+import NvIcon from "../../components/NvIcon.jsx";
 
 export default function Dashboard() {
 
@@ -264,13 +265,13 @@ export default function Dashboard() {
 
               <span className="dashboard-badge">
 
-                ✨ Admin Panel
+                Admin Panel
 
               </span>
 
               <h1>
 
-                Welcome Back 👋
+                Welcome Back
 
               </h1>
 
@@ -290,7 +291,7 @@ export default function Dashboard() {
               onClick={fetchDashboard}
             >
 
-              🔄 Refresh
+              <NvIcon n="refresh" /> Refresh
 
             </button>
 
@@ -313,7 +314,7 @@ export default function Dashboard() {
             <div className="modern-card blogs">
 
               <div className="card-icon">
-                📝
+                <NvIcon n="notes" size={60} />
               </div>
 
               <div>
@@ -333,7 +334,7 @@ export default function Dashboard() {
             <div className="modern-card contacts">
 
               <div className="card-icon">
-                📩
+                <NvIcon n="inbox" size={60} />
               </div>
 
               <div>
@@ -353,7 +354,7 @@ export default function Dashboard() {
             <div className="modern-card nadi">
 
               <div className="card-icon">
-                🌿
+                <NvIcon n="heartbeat" size={60} />
               </div>
 
               <div>
@@ -373,7 +374,7 @@ export default function Dashboard() {
             <div className="modern-card dosha">
 
               <div className="card-icon">
-                🧘
+                <NvIcon n="yoga" size={60} />
               </div>
 
               <div>

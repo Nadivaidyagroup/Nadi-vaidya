@@ -194,7 +194,7 @@ export default function DoshaQuiz() {
       ) {
 
         setStatus(
-          "❌ Please fill all fields"
+          "Please fill all fields"
         );
 
         return;
@@ -237,7 +237,7 @@ export default function DoshaQuiz() {
           setShowResult(true);
 
           setStatus(
-            "✅ Result Generated Successfully"
+            "Result Generated Successfully"
           );
 
         } else {
@@ -245,7 +245,7 @@ export default function DoshaQuiz() {
           setStatus(
 
             response.data.message ||
-            "❌ Failed To Submit"
+            "Failed To Submit"
 
           );
 
@@ -256,7 +256,7 @@ export default function DoshaQuiz() {
         console.error(error);
 
         setStatus(
-          "❌ Server Error"
+          "Server Error"
         );
 
       } finally {

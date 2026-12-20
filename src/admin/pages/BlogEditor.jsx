@@ -148,10 +148,10 @@ export default function BlogEditor() {
           type: "ok",
           text:
             r.data.status !== "published"
-              ? "✅ Draft सेव हो गया (अभी वेबसाइट पर नहीं दिखेगा)"
+              ? "Draft सेव हो गया (अभी वेबसाइट पर नहीं दिखेगा)"
               : r.data.scheduled
-              ? `⏰ लेख schedule हो गया — ${r.data.publish_at.slice(0, 16)} बजे वेबसाइट पर अपने-आप आ जाएगा`
-              : `✅ लेख वेबसाइट पर प्रकाशित हो गया — nadivaidya.in/blog/${r.data.slug}`,
+              ? `लेख schedule हो गया — ${r.data.publish_at.slice(0, 16)} बजे वेबसाइट पर अपने-आप आ जाएगा`
+              : `लेख वेबसाइट पर प्रकाशित हो गया — nadivaidya.in/blog/${r.data.slug}`,
         });
       } else setMsg({ type: "err", text: r.data?.message || "सेव नहीं हुआ" });
     } catch (e) {
@@ -356,7 +356,7 @@ export default function BlogEditor() {
 
               <div className="ba-save">
                 <button type="button" className="appt-btn" disabled={saving} onClick={() => save("published")}>
-                  {saving ? "सेव हो रहा है…" : isEdit && form.status === "published" ? "बदलाव सेव करें" : "🚀 वेबसाइट पर प्रकाशित करें"}
+                  {saving ? "सेव हो रहा है…" : isEdit && form.status === "published" ? "बदलाव सेव करें" : "वेबसाइट पर प्रकाशित करें"}
                 </button>
                 <button type="button" className="ba-ghost" disabled={saving} onClick={() => save("draft")}>
                   {isEdit && form.status === "published" ? "वेबसाइट से हटाकर Draft करें" : "Draft सेव करें"}
@@ -412,7 +412,7 @@ function TranslationPanel({ postId, lang, slug, base, initial, onSaved }) {
           setTr({ title: "", excerpt: "", content: "" });
           onSaved(null);
         } else onSaved({ ...tr });
-        setMsg({ type: "ok", text: "✅ " + r.data.message });
+        setMsg({ type: "ok", text: "" + r.data.message });
       } else setMsg({ type: "err", text: r.data?.message || "सेव नहीं हुआ" });
     } catch (e) {
       setMsg({ type: "err", text: e?.response?.status === 401 ? "Login समाप्त — दोबारा login करें" : "Server error" });

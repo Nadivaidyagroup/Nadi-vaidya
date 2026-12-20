@@ -3,6 +3,7 @@
 import { Link } from "react-router-dom";
 import { VIDEOS } from "../data/videos.js";
 import "./videoSection.css";
+import NvIcon from "./NvIcon.jsx";
 
 export default function VideoSection() {
   if (!VIDEOS.length) return null;
@@ -31,7 +32,7 @@ export default function VideoSection() {
         <small className="vid-note">दवा में कोई भी बदलाव केवल डॉक्टर/वैद्य की सलाह से करें।</small>
         {v.blogSlug && (
           <Link to={`/blog/${v.blogSlug}`} className="vid-read">
-            📖 इस विषय पर पूरा लेख पढ़ें →
+            <NvIcon n="book" /> इस विषय पर पूरा लेख पढ़ें →
           </Link>
         )}
       </figcaption>
@@ -41,7 +42,7 @@ export default function VideoSection() {
   return (
     <section className="home-videos">
       <div className="container">
-        <h2 className="home-section-title">📺 वीडियो</h2>
+        <h2 className="home-section-title"><NvIcon n="tv" /> वीडियो</h2>
         <p className="home-section-sub">रोगों पर नाड़ी वैद्य की सलाह — देखें और परिवार के साथ साझा करें</p>
         <Card v={main} big />
         {rest.length > 0 && (

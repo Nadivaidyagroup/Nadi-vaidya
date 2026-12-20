@@ -3,12 +3,13 @@
 import { Helmet } from "react-helmet-async";
 
 import "./kaphaDiet.css";
+import NvIcon from "../components/NvIcon.jsx";
 
 const sections = [
 
   {
     title: "Fruits",
-    icon: "🍎",
+    icon: "apple",
 
     favor: [
       "Apples",
@@ -46,7 +47,7 @@ const sections = [
 
   {
     title: "Vegetables",
-    icon: "🥦",
+    icon: "salad",
 
     favor: [
       "Broccoli",
@@ -79,7 +80,7 @@ const sections = [
 
   {
     title: "Grains",
-    icon: "🌾",
+    icon: "wheat",
 
     favor: [
       "Barley",
@@ -108,7 +109,7 @@ const sections = [
 
   {
     title: "Dairy",
-    icon: "🥛",
+    icon: "milk",
 
     favor: [
       "Buttermilk",
@@ -133,7 +134,7 @@ const sections = [
 
   {
     title: "Spices",
-    icon: "🌶️",
+    icon: "pepper",
 
     favor: [
       "Black Pepper",
@@ -160,7 +161,7 @@ const sections = [
 
   {
     title: "Beverages",
-    icon: "🍵",
+    icon: "cup",
 
     favor: [
       "Apple Juice",
@@ -363,19 +364,19 @@ export default function KaphaDiet() {
                 <div className="dosha-points">
 
                   <div className="point">
-                    ✅ Warm Foods
+                    <NvIcon n="check" /> Warm Foods
                   </div>
 
                   <div className="point">
-                    ✅ Light Meals
+                    <NvIcon n="check" /> Light Meals
                   </div>
 
                   <div className="point">
-                    ✅ Spicy Flavors
+                    <NvIcon n="check" /> Spicy Flavors
                   </div>
 
                   <div className="point">
-                    ❌ Cold Drinks
+                    <NvIcon n="x" /> Cold Drinks
                   </div>
 
                 </div>
@@ -403,7 +404,7 @@ export default function KaphaDiet() {
                 <div className="section-title">
 
                   <span>
-                    {section.icon}
+                    <NvIcon n={section.icon} size={56} />
                   </span>
 
                   <h2>
@@ -519,27 +520,27 @@ export default function KaphaDiet() {
               <div className="tips-grid">
 
                 <div className="tip-item">
-                  🌞 Wake up early daily
+                  <NvIcon n="sun" /> Wake up early daily
                 </div>
 
                 <div className="tip-item">
-                  🚶 Exercise regularly
+                  <NvIcon n="walk" /> Exercise regularly
                 </div>
 
                 <div className="tip-item">
-                  🌶️ Eat warm spicy foods
+                  <NvIcon n="pepper" /> Eat warm spicy foods
                 </div>
 
                 <div className="tip-item">
-                  🧊 Avoid cold heavy meals
+                  <NvIcon n="snowflake" /> Avoid cold heavy meals
                 </div>
 
                 <div className="tip-item">
-                  🍵 Drink herbal tea
+                  <NvIcon n="cup" /> Drink herbal tea
                 </div>
 
                 <div className="tip-item">
-                  🧘 Practice yoga & meditation
+                  <NvIcon n="yoga" /> Practice yoga & meditation
                 </div>
 
               </div>

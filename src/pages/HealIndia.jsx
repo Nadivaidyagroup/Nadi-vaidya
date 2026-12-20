@@ -5,12 +5,13 @@ import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 
 import "./HealIndia.css";
+import NvIcon from "../components/NvIcon.jsx";
 
 const objectives = [
 
   {
     title: "Health Care",
-    icon: "🩺",
+    icon: "stethoscope",
 
     points: [
       "Ayurveda wellness awareness",
@@ -23,7 +24,7 @@ const objectives = [
 
   {
     title: "Education",
-    icon: "📚",
+    icon: "books",
 
     points: [
       "Ayurveda training programs",
@@ -36,7 +37,7 @@ const objectives = [
 
   {
     title: "Organic Farming",
-    icon: "🌱",
+    icon: "tractor",
 
     points: [
       "Herbal plantation drives",
@@ -49,7 +50,7 @@ const objectives = [
 
   {
     title: "Livelihood",
-    icon: "💼",
+    icon: "briefcase",
 
     points: [
       "Employment opportunities",
@@ -92,7 +93,7 @@ export default function HealIndia() {
 
               <span className="heal-tag">
 
-                🌿 Heal India Trust
+                <NvIcon n="heart-handshake" /> Heal India Trust
 
               </span>
 
@@ -196,7 +197,7 @@ export default function HealIndia() {
 
                   <div className="heal-icon">
 
-                    {item.icon}
+                    <NvIcon n={item.icon} size={56} />
 
                   </div>
 
@@ -241,7 +242,7 @@ export default function HealIndia() {
 
                 <span className="heal-cta-mini">
 
-                  🌿 Join Heal India Mission
+                  <NvIcon n="heart-handshake" /> Join Heal India Mission
 
                 </span>
 

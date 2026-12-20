@@ -2,27 +2,7 @@
 
 import { Link } from "react-router-dom";
 
-import {
-  FaPhoneAlt,
-  FaEnvelope,
-  FaMapMarkerAlt,
-  FaLeaf,
-  FaFacebookF,
-  FaInstagram,
-  FaYoutube
-} from "react-icons/fa";
-
-import {
-  MdHealthAndSafety
-} from "react-icons/md";
-
-import {
-  GiMedicines
-} from "react-icons/gi";
-
-import {
-  PiStudentFill
-} from "react-icons/pi";
+import NvIcon from "./NvIcon.jsx";
 
 import logoUrl from "../assets/logo/logo.png";
 
@@ -71,7 +51,7 @@ export default function Footer() {
                 aria-label="Facebook"
               >
 
-                <FaFacebookF />
+                <NvIcon n="facebook" size={42} />
 
               </a>
 
@@ -80,7 +60,7 @@ export default function Footer() {
                 aria-label="Instagram"
               >
 
-                <FaInstagram />
+                <NvIcon n="instagram" size={42} />
 
               </a>
 
@@ -89,7 +69,7 @@ export default function Footer() {
                 aria-label="YouTube"
               >
 
-                <FaYoutube />
+                <NvIcon n="youtube" size={42} />
 
               </a>
 
@@ -182,7 +162,7 @@ export default function Footer() {
               {clinics.map((c) => (
                 <div className="footer-contact-item" key={c.slug}>
                   <div className="footer-contact-icon">
-                    <FaMapMarkerAlt />
+                    <NvIcon n="map-pin" size={40} />
                   </div>
                   <div>
                     <Link to={`/${c.slug}`}>
@@ -190,14 +170,14 @@ export default function Footer() {
                     </Link>
                     <span className="footer-location">{c.address}</span>
                     <a href={`tel:+91${c.phone.replace(/\D/g, "")}`}>
-                      <FaPhoneAlt /> {c.phone}
+                      <NvIcon n="phone" /> {c.phone}
                     </a>
                   </div>
                 </div>
               ))}
               <div className="footer-contact-item">
                 <div className="footer-contact-icon">
-                  <FaLeaf />
+                  <NvIcon n="clock" size={40} />
                 </div>
                 <div>
                   <span className="footer-location">

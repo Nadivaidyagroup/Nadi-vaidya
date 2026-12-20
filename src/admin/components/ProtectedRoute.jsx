@@ -3,6 +3,7 @@
 import { Navigate } from "react-router-dom";
 
 import "./protectedRoute.css";
+import NvIcon from "../../components/NvIcon.jsx";
 
 export default function ProtectedRoute({
   children
@@ -26,7 +27,7 @@ export default function ProtectedRoute({
         <div className="admin-protected-box">
 
           <div className="admin-protected-icon">
-            🔒
+            <NvIcon n="lock" />
           </div>
 
           <h2>

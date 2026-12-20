@@ -11,6 +11,7 @@ import Sidebar from "../components/Sidebar";
 
 
 import "./nadiForms.css";
+import NvIcon from "../../components/NvIcon.jsx";
 
 export default function NadiForms() {
 
@@ -134,7 +135,7 @@ export default function NadiForms() {
         );
 
         setStatus(
-          "✅ Form deleted successfully"
+          "Form deleted successfully"
         );
 
       } catch (error) {
@@ -142,7 +143,7 @@ export default function NadiForms() {
         console.error(error);
 
         setStatus(
-          "❌ Failed to delete form"
+          "Failed to delete form"
         );
 
       }
@@ -382,7 +383,7 @@ export default function NadiForms() {
 
               <span className="hero-badge">
 
-                🌿 Nadi Management
+                <NvIcon n="heartbeat" /> Nadi Management
 
               </span>
 
@@ -424,7 +425,7 @@ export default function NadiForms() {
             <div className="search-box">
 
               <span>
-                🔍
+                <NvIcon n="search" />
               </span>
 
               <input
@@ -592,7 +593,7 @@ export default function NadiForms() {
                                 href={`tel:${item.phone}`}
                               >
 
-                                📞 {item.phone}
+                                <NvIcon n="phone" /> {item.phone}
 
                               </a>
 
@@ -600,7 +601,7 @@ export default function NadiForms() {
                                 href={`mailto:${item.email}`}
                               >
 
-                                ✉️ {item.email}
+                                <NvIcon n="mail" /> {item.email}
 
                               </a>
 

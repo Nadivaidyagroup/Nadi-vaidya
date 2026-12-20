@@ -10,17 +10,8 @@ import {
   Link
 } from "react-router-dom";
 
-import {
-  FaWhatsapp,
-  FaPhoneAlt,
-  FaEnvelope,
-  FaGlobe,
-  FaTimes
-} from "react-icons/fa";
-
-import {
-  IoSparkles
-} from "react-icons/io5";
+import { TbChevronRight, TbMessageCircle, TbX } from "react-icons/tb";
+import NvIcon from "./NvIcon.jsx";
 
 import "./floatingContactButtons.css";
 import { clinics, whatsappLink } from "../data/clinics.js";
@@ -185,7 +176,7 @@ export default function FloatingContactButtons() {
 
         <div className="floating-notification">
 
-          Need Help? 👋
+          Need Help?
 
         </div>
 
@@ -206,8 +197,8 @@ export default function FloatingContactButtons() {
         <span className="trigger-icon">
 
           {open
-            ? <FaTimes />
-            : <IoSparkles />
+            ? <TbX />
+            : <TbMessageCircle />
           }
 
         </span>
@@ -229,7 +220,7 @@ export default function FloatingContactButtons() {
 
           <p>
 
-            👋 नमस्ते! अपॉइंटमेंट के लिए WhatsApp या कॉल करें — OPD सुबह 8 से दोपहर 1 बजे।
+            नमस्ते! अपॉइंटमेंट के लिए WhatsApp या कॉल करें — OPD सुबह 8 से दोपहर 1 बजे।
 
           </p>
 
@@ -243,7 +234,7 @@ export default function FloatingContactButtons() {
           className="floating-card whatsapp-card"
         >
           <div className="floating-card-icon">
-            <FaWhatsapp />
+            <NvIcon n="whatsapp" size={46} />
           </div>
           <div className="floating-card-content">
             <h4>WhatsApp — Karnal</h4>
@@ -252,7 +243,7 @@ export default function FloatingContactButtons() {
 
           <div className="floating-arrow">
 
-            ↗
+            <TbChevronRight className="nv-chev" aria-hidden="true" />
 
           </div>
 
@@ -266,7 +257,7 @@ export default function FloatingContactButtons() {
           className="floating-card whatsapp-card"
         >
           <div className="floating-card-icon">
-            <FaWhatsapp />
+            <NvIcon n="whatsapp" size={46} />
           </div>
           <div className="floating-card-content">
             <h4>WhatsApp — Vrindavan</h4>
@@ -275,7 +266,7 @@ export default function FloatingContactButtons() {
 
           <div className="floating-arrow">
 
-            ↗
+            <TbChevronRight className="nv-chev" aria-hidden="true" />
 
           </div>
 
@@ -287,14 +278,14 @@ export default function FloatingContactButtons() {
           className="floating-card call-card"
         >
           <div className="floating-card-icon">
-            <FaPhoneAlt />
+            <NvIcon n="phone" size={46} />
           </div>
           <div className="floating-card-content">
             <h4>Call — Karnal</h4>
             <span>{clinics[0].phone}</span>
           </div>
           <div className="floating-arrow">
-            ↗
+            <TbChevronRight className="nv-chev" aria-hidden="true" />
           </div>
         </a>
         <a
@@ -302,7 +293,7 @@ export default function FloatingContactButtons() {
           className="floating-card call-card"
         >
           <div className="floating-card-icon">
-            <FaPhoneAlt />
+            <NvIcon n="phone" size={46} />
           </div>
           <div className="floating-card-content">
             <h4>Call — Vrindavan</h4>
@@ -311,7 +302,7 @@ export default function FloatingContactButtons() {
 
           <div className="floating-arrow">
 
-            ↗
+            <TbChevronRight className="nv-chev" aria-hidden="true" />
 
           </div>
 
@@ -325,7 +316,7 @@ export default function FloatingContactButtons() {
 
           <div className="floating-card-icon">
 
-            <FaGlobe />
+            <NvIcon n="info" size={46} />
 
           </div>
 
@@ -343,7 +334,7 @@ export default function FloatingContactButtons() {
 
           <div className="floating-arrow">
 
-            ↗
+            <TbChevronRight className="nv-chev" aria-hidden="true" />
 
           </div>
 

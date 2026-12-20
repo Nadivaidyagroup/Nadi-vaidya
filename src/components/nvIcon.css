@@ -1,0 +1,112 @@
+/* ऐप वाला आइकन और card फ़ॉर्मेट: मरून #7A1F2B / सुनहरा #C9A24A / क्रीम #FAF6EE */
+:root {
+  --nv-maroon: #7a1f2b;
+  --nv-gold: #c9a24a;
+  --nv-line: #d8be7e;
+  --nv-cream: #faf6ee;
+}
+
+span.nv-ic.nv-ic.nv-ic {
+  --s: var(--nv-size, 1.7em);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: var(--s);
+  height: var(--s);
+  margin: 0;
+  padding: 0;
+  border: 1.5px solid var(--nv-gold);
+  border-radius: 50%;
+  background: var(--nv-cream);
+  color: var(--nv-maroon);
+  font-size: inherit;
+  line-height: 1;
+  vertical-align: middle;
+}
+span.nv-ic.nv-ic.nv-ic > svg {
+  width: 60%;
+  height: 60%;
+  margin: 0;
+  stroke-width: 1.75;
+  color: inherit;
+}
+
+/* आइकन वाले card: सफ़ेद, सुनहरी पतली line, मरून शीर्षक */
+.why-item,
+.org-card,
+.clinic-card,
+.info-item,
+.heal-card,
+.floating-menu-box .floating-card {
+  background: #fff !important;
+  border: 1.5px solid var(--nv-line) !important;
+}
+.why-item h3,
+.org-card h3,
+.clinic-card .clinic-card-name,
+.info-item h4,
+.heal-card h3,
+.floating-menu-box .floating-card-content h4 { color: var(--nv-maroon) !important; }
+
+.why-item { display: grid; grid-template-columns: auto 1fr; column-gap: 14px; align-items: start; }
+.why-item > .nv-ic { grid-row: 1 / span 2; }
+.org-card.org-row { display: flex; align-items: center; gap: 14px; }
+.org-card.org-row > div { flex: 1; min-width: 0; }
+.nv-chev { flex: none; width: 22px; height: 22px; color: var(--nv-gold); }
+
+.clinic-card .clinic-facts li { align-items: center; }
+
+/* रंगीन चौकोर आइकन-डिब्बों की जगह सिर्फ़ emblem */
+.info-item .info-icon,
+.heal-card .heal-icon,
+.floating-card .floating-card-icon,
+.modern-sidebar .logo-circle,
+.modern-card .card-icon,
+.footer-contact-item .footer-contact-icon {
+  width: auto;
+  min-width: 0;
+  height: auto;
+  background: none !important;
+  box-shadow: none;
+}
+.footer-modern .footer-socials a,
+.footer-modern .footer-socials a:hover { background: none; box-shadow: none; }
+
+/* मोबाइल menu — ऐप की पंक्तियों जैसा */
+.mobile-menu .mobile-menu-links .ct-menu-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 14px;
+  background: #fff;
+  border: 1.5px solid var(--nv-line);
+  color: var(--nv-maroon);
+}
+.mobile-menu .mobile-menu-links .ct-menu-link.active { background: var(--nv-cream); border-color: var(--nv-gold); }
+.mobile-menu .mobile-menu-links .ct-menu-link .nv-chev { margin-left: auto; }
+.mobile-menu .mobile-shop-btn { gap: 10px; }
+
+.book-done .book-done-badge { width: auto; height: auto; background: none; line-height: 1; }
+.blog-card-noimg { display: flex; align-items: center; justify-content: center; }
+.footer-contact-item .footer-contact-icon,
+.info-item .info-icon,
+.floating-card .floating-card-icon { flex: none; }
+.heal-card .heal-icon { justify-content: flex-start; }
+.section-title > span:has(> .nv-ic) {
+  width: auto; min-width: 0; height: auto; padding: 0;
+  background: none; box-shadow: none; line-height: 1;
+}
+.blog-share { gap: 8px; }
+
+/* तैरता हुआ संपर्क बटन — वही emblem */
+.floating-contact-area .floating-trigger,
+.floating-contact-area .floating-trigger.active {
+  border-radius: 50%;
+  background: var(--nv-cream);
+  border: 2px solid var(--nv-gold);
+  box-shadow: 0 10px 26px rgba(122, 31, 43, .25);
+}
+.floating-contact-area .trigger-icon { color: var(--nv-maroon); }
+.floating-contact-area .trigger-wave { border-color: rgba(201, 162, 74, .5); }
+.floating-contact-area .welcome-box { background: var(--nv-cream); }

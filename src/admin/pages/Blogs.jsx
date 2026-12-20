@@ -8,6 +8,7 @@ import Sidebar from "../components/Sidebar";
 import { categoryOf, hindiDate } from "../../data/blogCategories.js";
 import "./appointments.css";
 import "./blogAdmin.css";
+import NvIcon from "../../components/NvIcon.jsx";
 
 export default function Blogs() {
   const [rows, setRows] = useState([]);
@@ -78,16 +79,16 @@ export default function Blogs() {
               {rows.map((r) => (
                 <div className="ba-row" key={r.id}>
                   <div className="ba-thumb">
-                    {r.image ? <img src={r.image} alt="" /> : <span>🌿</span>}
+                    {r.image ? <img src={r.image} alt="" /> : <span><NvIcon n="article" /></span>}
                   </div>
                   <div className="ba-info">
                     <div className="ba-title">{r.title}</div>
                     <div className="appt-sub">
-                      {categoryOf(r.category)?.hi || "—"} • {hindiDate(r.created_at)} • 🌐 {r.langs?.length || 1}/12 भाषाएँ{" "}
+                      {categoryOf(r.category)?.hi || "—"} • {hindiDate(r.created_at)} • <NvIcon n="world" /> {r.langs?.length || 1}/12 भाषाएँ{" "}
                       {r.status === "draft" ? (
                         <span className="ba-draft">Draft (वेबसाइट पर नहीं दिखेगा)</span>
                       ) : r.scheduled ? (
-                        <span className="ba-draft">⏰ Scheduled: {String(r.created_at).slice(0, 16)}</span>
+                        <span className="ba-draft"><NvIcon n="clock" /> Scheduled: {String(r.created_at).slice(0, 16)}</span>
                       ) : (
                         <span className="ba-live">Published</span>
                       )}

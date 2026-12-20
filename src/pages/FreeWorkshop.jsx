@@ -7,6 +7,7 @@ import "./freeWorkshop.css";
 import workshopImg from "../assets/images/workshop.jpg";
 import hospitalImg from "../assets/images/hospital.jpg";
 import abroadImg from "../assets/images/abroad.jpg";
+import NvIcon from "../components/NvIcon.jsx";
 
 export default function FreeWorkshop() {
 
@@ -231,31 +232,31 @@ export default function FreeWorkshop() {
             <div className="fw-list">
 
               <div>
-                ✔ Hands-on Ayurveda training by Dr Ajit Singh Yadav
+                <NvIcon n="check" /> Hands-on Ayurveda training by Dr Ajit Singh Yadav
               </div>
 
               <div>
-                ✔ Practical pulse diagnosis learning
+                <NvIcon n="check" /> Practical pulse diagnosis learning
               </div>
 
               <div>
-                ✔ Workshop kit included
+                <NvIcon n="check" /> Workshop kit included
               </div>
 
               <div>
-                ✔ Lunch, tea and snacks included
+                <NvIcon n="check" /> Lunch, tea and snacks included
               </div>
 
               <div>
-                ✔ E-Certificate provided
+                <NvIcon n="check" /> E-Certificate provided
               </div>
 
               <div>
-                ✔ One-time registration fee: ₹1500
+                <NvIcon n="check" /> One-time registration fee: ₹1500
               </div>
 
               <div>
-                ✔ Future workshop access support
+                <NvIcon n="check" /> Future workshop access support
               </div>
 
             </div>
@@ -298,7 +299,7 @@ export default function FreeWorkshop() {
                   key={i}
                   className="fw-benefit-card"
                 >
-                  ✔ {item}
+                  <NvIcon n="check" /> {item}
                 </div>
 
               ))}

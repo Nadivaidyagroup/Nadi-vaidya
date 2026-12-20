@@ -19,6 +19,7 @@ import axios from "axios";
 import blogsData from "../data/cleanBlogs.json";
 
 import "./singleBlog.css";
+import NvIcon from "../components/NvIcon.jsx";
 
 export default function SingleBlog() {
 
@@ -517,7 +518,7 @@ export default function SingleBlog() {
 
                 <span>
 
-                  ✍{" "}
+                  <NvIcon n="pencil" />{" "}
 
                   {blog.author ||
                     "Nadi Vaidya"}
@@ -526,7 +527,7 @@ export default function SingleBlog() {
 
                 <span>
 
-                  📅{" "}
+                  <NvIcon n="calendar" />{" "}
 
                   {blog.date
 

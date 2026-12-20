@@ -5,6 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useSearchParams, Link } from "react-router-dom";
 import axios from "axios";
 import { clinics, OPD_TIME } from "../data/clinics.js";
+import NvIcon from "../components/NvIcon.jsx";
 import "./clinic.css";
 import "./bookAppointment.css";
 
@@ -136,7 +137,7 @@ export default function BookAppointment() {
       <div className="clinic-page">
         <section className="container book-wrap">
           <div className="book-card book-done">
-            <div className="book-done-badge" aria-hidden="true">✓</div>
+            <div className="book-done-badge" aria-hidden="true"><NvIcon n="check" size={68} /></div>
             <h1>आपका अपॉइंटमेंट बुक हो गया</h1>
             <p className="book-ref">बुकिंग नंबर: <strong>{done.id}</strong></p>
             <dl className="book-summary">

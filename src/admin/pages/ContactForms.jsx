@@ -134,14 +134,14 @@ export default function ContactForms() {
           );
 
           setStatus(
-            "✅ Contact form deleted successfully"
+            "Contact form deleted successfully"
           );
 
         } else {
 
           setStatus(
             response.data.message ||
-            "❌ Failed to delete form"
+            "Failed to delete form"
           );
 
         }
@@ -151,7 +151,7 @@ export default function ContactForms() {
         console.error(error);
 
         setStatus(
-          "❌ Server error while deleting form"
+          "Server error while deleting form"
         );
 
       }

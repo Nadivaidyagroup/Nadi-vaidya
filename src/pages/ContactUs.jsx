@@ -12,6 +12,7 @@ import {
 
 import "./contact.css";
 import { OPD_TIME, clinics, whatsappLink } from "../data/clinics.js";
+import NvIcon from "../components/NvIcon.jsx";
 
 export default function ContactUs() {
 
@@ -126,7 +127,7 @@ export default function ContactUs() {
             type: "success",
 
             text:
-              "✅ Message sent successfully!"
+              "Message sent successfully!"
 
           });
 
@@ -154,7 +155,7 @@ export default function ContactUs() {
 
             text:
               response.data.message ||
-              "❌ Failed to send message"
+              "Failed to send message"
 
           });
 
@@ -169,7 +170,7 @@ export default function ContactUs() {
           type: "error",
 
           text:
-            "❌ Server error. Please try again."
+            "Server error. Please try again."
 
         });
 
@@ -213,7 +214,7 @@ export default function ContactUs() {
 
               <span className="hero-badge">
 
-                🌿 Karnal • Vrindavan • OPD 8 AM–1 PM
+                <NvIcon n="map-pin" /> Karnal • Vrindavan • OPD 8 AM–1 PM
 
               </span>
 
@@ -261,21 +262,21 @@ export default function ContactUs() {
                 <div className="info-list">
                   {clinics.map((c) => (
                     <div className="info-item" key={c.slug}>
-                      <div className="info-icon">📍</div>
+                      <div className="info-icon"><NvIcon n="map-pin" size={48} /></div>
                       <div>
                         <h4>
                           {c.name} — {c.city}
                         </h4>
                         <p>{c.address}</p>
                         <a href={`tel:+91${c.phone.replace(/\D/g, "")}`}>
-                          📞 {c.phone}
+                          <NvIcon n="phone" /> {c.phone}
                         </a>
                         <a
                           href={whatsappLink(c.phone, `${c.city} clinic`)}
                           target="_blank"
                           rel="noopener noreferrer"
                         >
-                          💬 WhatsApp पर अपॉइंटमेंट
+                          <NvIcon n="whatsapp" /> WhatsApp पर अपॉइंटमेंट
                         </a>
                       </div>
                     </div>

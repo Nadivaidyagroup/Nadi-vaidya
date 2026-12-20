@@ -3,12 +3,13 @@
 import { Helmet } from "react-helmet-async";
 
 import "./VataDiet.css";
+import NvIcon from "../components/NvIcon.jsx";
 
 const sections = [
 
   {
     title: "Fruits",
-    icon: "🍎",
+    icon: "apple",
 
     favor: [
       "Apples",
@@ -45,7 +46,7 @@ const sections = [
 
   {
     title: "Vegetables",
-    icon: "🥦",
+    icon: "salad",
 
     favor: [
       "Asparagus",
@@ -78,7 +79,7 @@ const sections = [
 
   {
     title: "Grains",
-    icon: "🌾",
+    icon: "wheat",
 
     favor: [
       "Barley",
@@ -107,7 +108,7 @@ const sections = [
 
   {
     title: "Dairy",
-    icon: "🥛",
+    icon: "milk",
 
     favor: [
       "Buttermilk",
@@ -330,19 +331,19 @@ export default function VataDiet() {
                 <div className="dosha-points">
 
                   <div className="point">
-                    ✅ Warm Foods
+                    <NvIcon n="check" /> Warm Foods
                   </div>
 
                   <div className="point">
-                    ✅ Grounding Meals
+                    <NvIcon n="check" /> Grounding Meals
                   </div>
 
                   <div className="point">
-                    ✅ Healthy Oils
+                    <NvIcon n="check" /> Healthy Oils
                   </div>
 
                   <div className="point">
-                    ❌ Cold Dry Foods
+                    <NvIcon n="x" /> Cold Dry Foods
                   </div>
 
                 </div>
@@ -370,7 +371,7 @@ export default function VataDiet() {
                 <div className="section-title">
 
                   <span>
-                    {section.icon}
+                    <NvIcon n={section.icon} size={56} />
                   </span>
 
                   <h2>
@@ -486,27 +487,27 @@ export default function VataDiet() {
               <div className="tips-grid">
 
                 <div className="tip-item">
-                  🌞 Follow a regular routine
+                  <NvIcon n="sun" /> Follow a regular routine
                 </div>
 
                 <div className="tip-item">
-                  🥣 Eat warm cooked meals
+                  <NvIcon n="bowl" /> Eat warm cooked meals
                 </div>
 
                 <div className="tip-item">
-                  🧘 Practice meditation
+                  <NvIcon n="yoga" /> Practice meditation
                 </div>
 
                 <div className="tip-item">
-                  💤 Get enough sleep
+                  <NvIcon n="sleep" /> Get enough sleep
                 </div>
 
                 <div className="tip-item">
-                  🍵 Drink warm herbal tea
+                  <NvIcon n="cup" /> Drink warm herbal tea
                 </div>
 
                 <div className="tip-item">
-                  🚶 Gentle yoga & walking
+                  <NvIcon n="walk" /> Gentle yoga & walking
                 </div>
 
               </div>

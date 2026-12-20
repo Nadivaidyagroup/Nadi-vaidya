@@ -13,16 +13,18 @@ import {
 import logoUrl from "../assets/logo/logo.png";
 import { OPD_TIME, todaysClinic, whatsappLink } from "../data/clinics.js";
 
+import { TbChevronRight, TbX } from "react-icons/tb";
 import "./header.css";
+import NvIcon from "./NvIcon.jsx";
 
 const menuItems = [
-  { label: "Home", path: "/" },
-  { label: "Karnal Clinic", path: "/karnal-clinic" },
-  { label: "Vrindavan Clinic", path: "/vrindavan-clinic" },
-  { label: "About Us", path: "/about-us" },
-  { label: "Dosha Quiz", path: "/dosha-quiz" },
-  { label: "Blog", path: "/blog" },
-  { label: "Contact", path: "/contact-us" }
+  { label: "Home", path: "/", icon: "home" },
+  { label: "Karnal Clinic", path: "/karnal-clinic", icon: "clinic" },
+  { label: "Vrindavan Clinic", path: "/vrindavan-clinic", icon: "clinic" },
+  { label: "About Us", path: "/about-us", icon: "user" },
+  { label: "Dosha Quiz", path: "/dosha-quiz", icon: "yoga" },
+  { label: "Blog", path: "/blog", icon: "article" },
+  { label: "Contact", path: "/contact-us", icon: "phone" }
 ];
 
 export default function Header() {
@@ -84,13 +86,13 @@ export default function Header() {
           <div className="top-strip-inner">
 
             <p className="top-strip-text">
-              🕗 OPD {OPD_TIME.label} • Karnal 1–10 • Vrindavan 11–31
+              <NvIcon n="clock" /> OPD {OPD_TIME.label} • Karnal 1–10 • Vrindavan 11–31
             </p>
             <a
               href={`tel:+91${todaysClinic().phone.replace(/\D/g, "")}`}
               className="top-call-link"
             >
-              📞 {todaysClinic().city}: {todaysClinic().phone}
+              <NvIcon n="phone" /> {todaysClinic().city}: {todaysClinic().phone}
             </a>
 
           </div>
@@ -223,7 +225,7 @@ export default function Header() {
             }
           >
 
-            ✕
+            <TbX aria-hidden="true" />
 
           </button>
 
@@ -255,7 +257,9 @@ export default function Header() {
 
                 >
 
+                  <NvIcon n={item.icon} size={38} />
                   {item.label}
+                  <TbChevronRight className="nv-chev" aria-hidden="true" />
 
                 </NavLink>
 
@@ -272,7 +276,7 @@ export default function Header() {
           className="mobile-shop-btn"
           onClick={() => setOpen(false)}
         >
-          📅 Book Appointment
+          <NvIcon n="calendar" /> Book Appointment
         </Link>
 
       </div>

@@ -31,6 +31,7 @@ Handoff notes for Claude. Owner talks in Hindi/Hinglish; reply in simple Hindi.
 - Line under doctors/hero: "बॉलीवुड, शीर्ष व्यापारिक घरानों एवं राजपरिवारों के परामर्शदाता".
 
 ## Style rules
+- **Icons (owner, 20 Dec 2026): same as the Smart Health app, everywhere.** Use `<NvIcon n="…" size={…} />` (`src/components/NvIcon.jsx`, Tabler line icon in a cream disc with gold ring, maroon #7A1F2B / gold #C9A24A / cream #FAF6EE). Never emoji as an icon, never a leaf icon. Icon cards: white, thin gold border, maroon title (`src/components/nvIcon.css`).
 - Hindi first and bold; English smaller, not bold.
 - Therapy name spelling: "विद्धकर्म" (correct Ayurvedic name).
 - Org cards (Pharmacy / Gurukul / Trust) only on About Us. No Gallery / Dosha Diet on home or menus.

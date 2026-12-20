@@ -11,6 +11,7 @@ import { BlogGrid } from "../components/BlogCards.jsx";
 import { todaysClinic, whatsappLink } from "../data/clinics.js";
 import "./clinic.css";
 import "./blog.css";
+import NvIcon from "../components/NvIcon.jsx";
 
 // पुरानी साइट (Gurukul) के /blog/... लेख अब nadivaidya.com पर हैं
 const OLD_BLOG_URL = "https://nadivaidya.com/blogs/news-blogs";
@@ -117,7 +118,7 @@ export default function BlogPost() {
 
         {langs.length > 1 && (
           <div className="blog-langs" role="navigation" aria-label={t.chooseLang}>
-            <span className="blog-langs-label">🌐 {t.chooseLang}</span>
+            <span className="blog-langs-label"><NvIcon n="world" /> {t.chooseLang}</span>
             <div className="blog-langs-list">
               {langs.map((l) => (
                 <Link
@@ -164,7 +165,7 @@ export default function BlogPost() {
           </div>
           <div className="blog-cta-btns">
             <Link className="clinic-btn clinic-btn-book" to="/appointment">
-              {t.book}
+              <NvIcon n="calendar" /> {t.book}
             </Link>
             <a
               className="clinic-btn clinic-btn-wa"
@@ -172,7 +173,7 @@ export default function BlogPost() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              WhatsApp
+              <NvIcon n="whatsapp" /> WhatsApp
             </a>
           </div>
         </div>
@@ -183,7 +184,7 @@ export default function BlogPost() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          {t.share}
+          <NvIcon n="whatsapp" /> {t.share}
         </a>
       </article>
 

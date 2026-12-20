@@ -16,6 +16,7 @@ import { ClinicCard, DoctorsStrip } from "./ClinicPage.jsx";
 import Therapies from "../components/Therapies.jsx";
 import { LatestArticles } from "../components/BlogCards.jsx";
 import VideoSection from "../components/VideoSection.jsx";
+import NvIcon from "../components/NvIcon.jsx";
 
 // नाड़ी देखते हुए हाथ — Gurukul Shopify CDN पर पहले से अपलोड फ़ोटो
 const HERO_IMG =
@@ -23,22 +24,22 @@ const HERO_IMG =
 
 const reasons = [
   {
-    icon: "🩺",
+    icon: "stethoscope",
     title: "पारंपरिक नाड़ी परीक्षा",
     text: "कलाई की नाड़ी से प्रकृति, दोषों के असंतुलन और अग्नि को समझकर परामर्श।",
   },
   {
-    icon: "🌿",
+    icon: "award",
     title: "36+ वर्ष का अनुभव",
     text: "नाड़ी वैद्य डॉ. अजीत सिंह यादव जी और नाड़ी वैद्य परिवार का क्लीनिकल अनुभव।",
   },
   {
-    icon: "🍽️",
+    icon: "food",
     title: "आहार व दिनचर्या",
     text: "आपकी प्रकृति के अनुसार भोजन, नींद और दिनचर्या का व्यावहारिक मार्गदर्शन।",
   },
   {
-    icon: "📍",
+    icon: "map-pin",
     title: "दो क्लीनिक",
     text: "करनाल (हरियाणा) और वृंदावन (मथुरा) — दोनों जगह सुबह 8 से दोपहर 1 बजे तक।",
   },
@@ -70,12 +71,12 @@ export default function Home() {
           </p>
 
           <div className="home-today">
-            🗓️ आज नाड़ी वैद्य OPD: <strong>{today.cityHi}</strong> • {OPD_TIME.labelHi}
+            <NvIcon n="calendar-event" /> आज नाड़ी वैद्य OPD: <strong>{today.cityHi}</strong> • {OPD_TIME.labelHi}
           </div>
 
           <div className="home-hero-actions">
             <Link className="clinic-btn clinic-btn-book" to="/appointment">
-              📅 ऑनलाइन अपॉइंटमेंट बुक करें
+              <NvIcon n="calendar" /> ऑनलाइन अपॉइंटमेंट बुक करें
             </Link>
             <a
               className="clinic-btn clinic-btn-wa"
@@ -83,16 +84,16 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              WhatsApp
+              <NvIcon n="whatsapp" /> WhatsApp
             </a>
             <a
               className="clinic-btn clinic-btn-call"
               href={`tel:+91${today.phone.replace(/\D/g, "")}`}
             >
-              📞 {today.phone}
+              <NvIcon n="phone" /> {today.phone}
             </a>
             <a className="clinic-btn clinic-btn-map" href="#clinics">
-              दोनों क्लीनिक देखें
+              <NvIcon n="clinic" /> दोनों क्लीनिक देखें
             </a>
           </div>
         </div>
@@ -127,7 +128,7 @@ export default function Home() {
           <div className="why-grid">
             {reasons.map((r) => (
               <div className="why-item" key={r.title}>
-                <b>{r.icon}</b>
+                <NvIcon n={r.icon} size={48} />
                 <h3>{r.title}</h3>
                 <p>{r.text}</p>
               </div>

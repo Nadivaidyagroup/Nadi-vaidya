@@ -12,41 +12,42 @@ import {
   whatsappLink,
 } from "../data/clinics.js";
 import "./clinic.css";
+import NvIcon from "../components/NvIcon.jsx";
 
 export function ClinicCard({ clinic, compact = false }) {
   const tel = `tel:+91${clinic.phone.replace(/\D/g, "")}`;
   return (
     <article className="clinic-card">
       <p className="clinic-card-city">
-        📍 {clinic.city} • {clinic.cityHi}
+        <NvIcon n="map-pin" /> {clinic.city} • {clinic.cityHi}
       </p>
       <h3 className="clinic-card-name">{clinic.nameHi}</h3>
       <p className="clinic-card-namehi">{clinic.name}</p>
 
       <ul className="clinic-facts">
         <li>
-          <span>🕗</span>
+          <NvIcon n="clock" size={40} />
           <div>
             <strong>{OPD_TIME.labelHi}</strong>
             <small>{OPD_TIME.label}</small>
           </div>
         </li>
         <li>
-          <span>🗓️</span>
+          <NvIcon n="calendar-event" size={40} />
           <div>
             <strong>नाड़ी वैद्य OPD: {clinic.opdDaysHi}</strong>
             <small>Nadi Vaidya OPD: {clinic.opdDays}</small>
           </div>
         </li>
         <li>
-          <span>🏠</span>
+          <NvIcon n="home" size={40} />
           <div>
             <strong>{clinic.addressHi}</strong>
             <small>{clinic.address}</small>
           </div>
         </li>
         <li>
-          <span>📞</span>
+          <NvIcon n="phone" size={40} />
           <div>
             <a href={tel}>
               <strong>{clinic.phone}</strong>
@@ -60,17 +61,17 @@ export function ClinicCard({ clinic, compact = false }) {
           className="clinic-btn clinic-btn-book"
           to={`/appointment?clinic=${clinic.slug === "karnal-clinic" ? "karnal" : "vrindavan"}`}
         >
-          ऑनलाइन अपॉइंटमेंट बुक करें
+          <NvIcon n="calendar" /> ऑनलाइन अपॉइंटमेंट बुक करें
         </Link>
         <a className="clinic-btn clinic-btn-wa"
           href={whatsappLink(clinic.phone, `${clinic.city} clinic`)}
           target="_blank"
           rel="noopener noreferrer"
         >
-          WhatsApp
+          <NvIcon n="whatsapp" /> WhatsApp
         </a>
         <a className="clinic-btn clinic-btn-call" href={tel}>
-          कॉल करें
+          <NvIcon n="phone" /> कॉल करें
         </a>
         <a
           className="clinic-btn clinic-btn-map"
@@ -83,7 +84,7 @@ export function ClinicCard({ clinic, compact = false }) {
           target="_blank"
           rel="noopener noreferrer"
         >
-          रास्ता देखें
+          <NvIcon n="map-pin" /> रास्ता देखें
         </a>
       </div>
 

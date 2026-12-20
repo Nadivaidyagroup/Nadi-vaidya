@@ -14,6 +14,7 @@ import drAjit from "../assets/images/doctors/ajit-singh-yadav.jpg";
 import pulseImg from "../assets/images/workshop-dec-2023/33.jpg";
 import groupImg from "../assets/images/workshop-dec-2023/37.jpg";
 import teachImg from "../assets/images/workshop-dec-2023/2.jpg";
+import NvIcon from "../components/NvIcon.jsx";
 
 const stats = [
   { n: "1989", hi: "से निरंतर सेवा", en: "Serving since" },
@@ -58,7 +59,7 @@ export default function AboutUs() {
             <p className="ab-celeb">{CELEB_LINE.hi}</p>
             <div className="ab-hero-actions">
               <Link className="clinic-btn clinic-btn-book" to="/appointment">
-                📅 ऑनलाइन अपॉइंटमेंट बुक करें
+                <NvIcon n="calendar" /> ऑनलाइन अपॉइंटमेंट बुक करें
               </Link>
             </div>
           </div>

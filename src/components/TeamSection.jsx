@@ -3,6 +3,7 @@
 import Slider from "react-slick";
 
 import "./team.css";
+import NvIcon from "./NvIcon.jsx";
 
 export default function TeamSection({
   team = []
@@ -55,7 +56,7 @@ export default function TeamSection({
 
           <span className="team-mini-title">
 
-            🌿 Ayurveda Experts
+            <NvIcon n="stethoscope" /> Ayurveda Experts
 
           </span>
 

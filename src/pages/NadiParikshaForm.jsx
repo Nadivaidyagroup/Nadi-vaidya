@@ -119,7 +119,7 @@ export default function NadiParikshaForm() {
         ) {
 
           setResponseMessage(
-            "✅ Registration Submitted Successfully"
+            "Registration Submitted Successfully"
           );
 
           /*
@@ -159,7 +159,7 @@ export default function NadiParikshaForm() {
           setResponseMessage(
 
             response.data.message ||
-            "❌ Failed To Submit Form"
+            "Failed To Submit Form"
 
           );
 
@@ -170,7 +170,7 @@ export default function NadiParikshaForm() {
         console.error(error);
 
         setResponseMessage(
-          "❌ Server Error"
+          "Server Error"
         );
 
       } finally {

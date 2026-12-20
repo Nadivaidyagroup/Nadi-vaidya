@@ -8,6 +8,7 @@ import { BlogGrid } from "../components/BlogCards.jsx";
 import { BLOG_LANGS, saveLang, savedLang } from "../data/blogLanguages.js";
 import "./clinic.css";
 import "./blog.css";
+import NvIcon from "../components/NvIcon.jsx";
 
 export default function Blog() {
   const [params, setParams] = useSearchParams();
@@ -61,7 +62,7 @@ export default function Blog() {
 
       <div className="container blog-wrap">
         <div className="blog-langs blog-langs-list-page">
-          <span className="blog-langs-label">🌐 भाषा चुनें · Language</span>
+          <span className="blog-langs-label"><NvIcon n="world" /> भाषा चुनें · Language</span>
           <div className="blog-langs-list">
             {BLOG_LANGS.map((l) => (
               <button

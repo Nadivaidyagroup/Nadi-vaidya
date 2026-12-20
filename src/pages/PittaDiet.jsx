@@ -4,12 +4,13 @@ import React from "react";
 import { Helmet } from "react-helmet-async";
 
 import "./PittaDiet.css";
+import NvIcon from "../components/NvIcon.jsx";
 
 const dietData = [
 
   {
     title: "Fruits",
-    icon: "🍎",
+    icon: "apple",
 
     favor: [
       "Generally most sweet fruit",
@@ -61,7 +62,7 @@ const dietData = [
 
   {
     title: "Vegetables",
-    icon: "🥦",
+    icon: "salad",
 
     favor: [
       "Sweet & Bitter Vegetables",
@@ -107,7 +108,7 @@ const dietData = [
 
   {
     title: "Grains",
-    icon: "🌾",
+    icon: "wheat",
 
     favor: [
       "Amaranth",
@@ -141,7 +142,7 @@ const dietData = [
 
   {
     title: "Legumes",
-    icon: "🫘",
+    icon: "grain",
 
     favor: [
       "Black Beans",
@@ -173,7 +174,7 @@ const dietData = [
 
   {
     title: "Dairy",
-    icon: "🥛",
+    icon: "milk",
 
     favor: [
       "Unsalted Butter",
@@ -416,7 +417,7 @@ export default function PittaDiet() {
                 <div className="section-title">
 
                   <span>
-                    {section.icon}
+                    <NvIcon n={section.icon} size={56} />
                   </span>
 
                   <h2>
