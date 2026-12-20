@@ -195,6 +195,9 @@
 
 /* ऑनलाइन बुकिंग — सबसे प्रमुख बटन */
 .clinic-btn-book { background: #b8861b; color: #fff !important; flex-basis: 100%; }
+/* ऑनलाइन कंसल्टेशन (वीडियो) — OPD बुकिंग से अलग रंग, ताकि भ्रम न हो (owner, 21 Dec 2026) */
+.clinic-btn-consult { background: #7A1F2B; color: #fff !important; flex-basis: 100%; white-space: normal; text-align: center; }
+.home-hero2 .home-hero-actions .clinic-btn-consult { flex: 1 1 100%; font-size: 17px; }
 .home-hero-actions .clinic-btn-book { flex-basis: auto; }
 
 /* ===== होम hero: ऊपर साफ़ photo, नीचे matter (फ़ोन) / अगल-बगल (कंप्यूटर) ===== */

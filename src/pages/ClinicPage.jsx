@@ -10,6 +10,7 @@ import {
   doctors,
   getClinic,
   whatsappLink,
+  ONLINE_CONSULT,
 } from "../data/clinics.js";
 import "./clinic.css";
 import NvIcon from "../components/NvIcon.jsx";
@@ -61,8 +62,11 @@ export function ClinicCard({ clinic, compact = false }) {
           className="clinic-btn clinic-btn-book"
           to={`/appointment?clinic=${clinic.slug === "karnal-clinic" ? "karnal" : "vrindavan"}`}
         >
-          <NvIcon n="calendar" /> ऑनलाइन अपॉइंटमेंट बुक करें
+          <NvIcon n="calendar" /> क्लिनिक OPD अपॉइंटमेंट बुक करें
         </Link>
+        <a className="clinic-btn clinic-btn-consult" href={ONLINE_CONSULT.url} target="_blank" rel="noopener noreferrer">
+          <NvIcon n="video" /> {ONLINE_CONSULT.hi} · ₹{ONLINE_CONSULT.fee}
+        </a>
         <a className="clinic-btn clinic-btn-wa"
           href={whatsappLink(clinic.phone, `${clinic.city} clinic`)}
           target="_blank"

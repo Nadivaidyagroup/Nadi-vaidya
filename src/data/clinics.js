@@ -110,3 +110,12 @@ export const doctors = [
     photo: drMohit,
   },
 ];
+
+// ऑनलाइन कंसल्टेशन (owner, 21 Dec 2026): वीडियो कॉल पर परामर्श — Smart Health ऐप में बुक होता है
+// (ब्राउज़र में भी चलता है, डाउनलोड ज़रूरी नहीं)। क्लिनिक OPD की बुकिंग इससे अलग है (/appointment)।
+export const ONLINE_CONSULT = {
+  url: "https://nadi-vaidya-smart-health.expo.app/consult",
+  fee: 500,
+  hi: "ऑनलाइन वीडियो कंसल्टेशन",
+  en: "Online consultation (video call)",
+};

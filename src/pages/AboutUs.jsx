@@ -8,7 +8,7 @@ import "./aboutNew.css";
 import OurTeam from "../components/OurTeam";
 import OurOrgs from "../components/OurOrgs";
 import { ClinicCard } from "./ClinicPage.jsx";
-import { clinics, CELEB_LINE, OPD_TIME } from "../data/clinics.js";
+import { clinics, CELEB_LINE, OPD_TIME, ONLINE_CONSULT } from "../data/clinics.js";
 
 import drAjit from "../assets/images/doctors/ajit-singh-yadav.jpg";
 import pulseImg from "../assets/images/workshop-dec-2023/33.jpg";
@@ -59,8 +59,11 @@ export default function AboutUs() {
             <p className="ab-celeb">{CELEB_LINE.hi}</p>
             <div className="ab-hero-actions">
               <Link className="clinic-btn clinic-btn-book" to="/appointment">
-                <NvIcon n="calendar" /> ऑनलाइन अपॉइंटमेंट बुक करें
+                <NvIcon n="calendar" /> क्लिनिक OPD अपॉइंटमेंट बुक करें
               </Link>
+              <a className="clinic-btn clinic-btn-consult" href={ONLINE_CONSULT.url} target="_blank" rel="noopener noreferrer">
+                <NvIcon n="video" /> {ONLINE_CONSULT.hi} · ₹{ONLINE_CONSULT.fee}
+              </a>
             </div>
           </div>
           <div className="ab-hero-photo">
