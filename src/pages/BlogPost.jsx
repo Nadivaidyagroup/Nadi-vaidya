@@ -155,6 +155,9 @@ export default function BlogPost() {
 
         {t.translated && <p className="blog-translated">{t.translated}</p>}
 
+        {/* क्विज़ की सूचना यहाँ आती है (web-quiz.js भरता है) — owner, 22 Dec 2026 */}
+        <div data-nvq-teaser key={`t-${post.slug}`} />
+
         <div className="blog-content" dangerouslySetInnerHTML={{ __html: post.content }} />
 
         <p className="blog-disclaimer">{t.disclaimer}</p>
