@@ -6,6 +6,13 @@
 
 export const VIDEOS = [
   {
+    src: "/videos/fatty-liver-ghabraiye-mat.mp4",
+    poster: "/videos/fatty-liver-ghabraiye-mat.jpg",
+    titleHi: "फैटी लिवर — घबराइए मत, जड़ से समझिए",
+    titleEn: "Fatty Liver: don't panic, understand the root cause — Grade 1, 2, 3, diet & lifestyle — Nadi Vaidya Dr. Ajit Singh Yadav",
+    blogSlug: "fatty-liver-ayurveda",
+  },
+  {
     src: "/videos/ahar-nidra-brahmacharya-diabetes.mp4",
     poster: "/videos/ahar-nidra-brahmacharya-diabetes.jpg",
     titleHi: "स्वस्थ रहने के तीन स्तंभ — आहार, निद्रा और ब्रह्मचर्य (डायबिटीज़ में भी)",
