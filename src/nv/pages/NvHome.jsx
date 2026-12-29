@@ -72,7 +72,7 @@ export default function NvHome() {
   return (
 <NvRoot>
 
-<section className="nv-hero" {...par} style={{ position: "relative", background: "#cbd3b9", minHeight: "940px", display: "flex" }}>
+<section className="nv-hero nv-hero--full" {...par} style={{ position: "relative", background: "#cbd3b9", minHeight: "940px", display: "flex" }}>
 <picture className="nv-rib" style={{ position: "absolute", right: "3%", top: "0", width: "54%", height: "100%", display: "block" }}><source media="(prefers-reduced-motion: reduce)" srcSet="/nv/ribbon-still.webp" /><source media="(max-width: 820px)" srcSet="/nv/ribbon-phone.webp" /><img src="/nv/ribbon-desktop.webp" alt="हवा में लहराता हुआ पन्ना-हरे रंग का रेशमी रिबन, जिस पर सोने की कढ़ाई और कमल हैं" style={{ display: "block", width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 40%", WebkitMaskImage: "linear-gradient(90deg, transparent, #000 16%, #000 84%, transparent)", maskImage: "linear-gradient(90deg, transparent, #000 16%, #000 84%, transparent)" }} /></picture>
 <div className="nv-par nv-wideleaf" style={{ '--d': "26px", position: "absolute", left: "41%", top: "70px", width: "120px" }}><img className="nv-sway" src="/nv/leaf-sage.webp" alt="" style={{ display: "block", width: "100%" }} /></div>
 <div className="nv-par nv-wideleaf" style={{ '--d': "40px", position: "absolute", right: "1%", top: "170px", width: "150px" }}><img className="nv-drift" src="/nv/leaf-copper.webp" alt="" style={{ display: "block", width: "100%" }} /></div>

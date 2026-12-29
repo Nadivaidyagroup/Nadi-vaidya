@@ -38,7 +38,7 @@ export default function NvClinic({ place }) {
 </div>
 <div className="nv-par nv-wideleaf" style={{ '--d': "40px", position: "absolute", right: "2%", top: "130px", width: "116px" }}><img className="nv-drift" src={T.leaf} alt="" style={{ display: "block", width: "100%" }} /></div>
 <div style={{ position: "relative", width: "100%", maxWidth: "1280px", margin: "0 auto", padding: "20px 24px 56px", boxSizing: "border-box", display: "flex", flexDirection: "column" }}>
-<SiteHeader active={place} />
+<SiteHeader active={place} light={place === "vrindavan"} />
 <div className="nv-ht" style={{ margin: "0", padding: "76px 0 24px", maxWidth: "580px" }}>
 <p style={{ margin: "0 0 14px", display: "inline-block", background: "#f7b563", color: "#0a332b", borderRadius: "9px", padding: "8px 16px", fontWeight: "700" }}>{status}</p>
 <h1 style={{ margin: "0", fontFamily: "'Rozha One', serif", fontWeight: "400", fontSize: "clamp(66px, 9.6vw, 136px)", lineHeight: "1.1" }}>{L(c.city.hi, c.city.en)}</h1>

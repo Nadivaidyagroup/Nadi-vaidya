@@ -45,27 +45,28 @@ const HOME_NAV = [
   { href: "#clinics", hi: "क्लीनिक", en: "Clinics" },
 ];
 
-/** Header (owner, 29 Dec 2026: सफ़ेद डिब्बा नहीं — logo एक हल्के काँच-जैसे पदक में, नीचे हल्के 3D बटन).
+/** Header (owner, 29 Dec 2026): कोई डिब्बा या बटन नहीं — logo और menu सीधे पृष्ठभूमि पर,
+ *  गहरे उभरे (letterpress) अक्षरों में. light=true → गहरे hero (वृंदावन) पर हल्के अक्षर.
  *  home=true → होम पेज वाले (अंदर के links + "समय लीजिए"); बाकी: active = "karnal" | "vrindavan" | "appointment" | undefined */
-export function SiteHeader({ home = false, active }) {
+export function SiteHeader({ home = false, active, light = false }) {
   const { L, flip } = useLang();
-  const logo = <img src="/nv/logo-nadi-vaidya.png" alt="Nadi Vaidya" style={{ display: "block", height: "52px", width: "110px", objectFit: "contain" }} />;
+  const logo = <img src="/nv/logo-nadi-vaidya.png" alt="Nadi Vaidya" className="nv-logo" />;
   return (
-    <header className="nv-head">
-      {home ? <span className="nv-medal">{logo}</span> : <Link to="/" className="nv-medal">{logo}</Link>}
-      <nav aria-label="Main" className="nv-chips">
+    <header className={"nv-head" + (light ? " nv-head--light" : "")}>
+      {home ? <span className="nv-logo-wrap">{logo}</span> : <Link to="/" className="nv-logo-wrap">{logo}</Link>}
+      <nav aria-label="Main" className="nv-navtxt">
         {home
-          ? HOME_NAV.map((n) => <a key={n.href} href={n.href} className="nv-chip">{L(n.hi, n.en)}</a>)
+          ? HOME_NAV.map((n) => <a key={n.href} href={n.href}>{L(n.hi, n.en)}</a>)
           : NAV.map((n) => (
-              <Link key={n.id} to={n.to} aria-current={active === n.id ? "page" : undefined} className={"nv-chip" + (active === n.id ? " nv-chip--on" : "")}>{L(n.hi, n.en)}</Link>
+              <Link key={n.id} to={n.to} aria-current={active === n.id ? "page" : undefined} className={active === n.id ? "on" : undefined}>{L(n.hi, n.en)}</Link>
             ))}
       </nav>
-      <div className="nv-head-act">
-        <button type="button" onClick={flip} className="nv-chip nv-chip--lang">{L("English", "हिन्दी")}</button>
+      <div className="nv-navtxt nv-navtxt--act">
+        <button type="button" onClick={flip}>{L("English", "हिन्दी")}</button>
         {home ? (
-          <Link to="/appointment" className="nv-btn3d nv-btn3d--amber nv-btn3d--sm">{L("समय लीजिए", "Book a visit")}</Link>
+          <Link to="/appointment" className="nv-navcta">{L("समय लीजिए", "Book a visit")} <span aria-hidden="true">→</span></Link>
         ) : (
-          <a href={PHONE.tel} className="nv-btn3d nv-btn3d--green nv-btn3d--sm">{PHONE.label}</a>
+          <a href={PHONE.tel} className="nv-navcta">{PHONE.label}</a>
         )}
       </div>
     </header>
