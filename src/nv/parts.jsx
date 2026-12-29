@@ -112,7 +112,6 @@ export function VaidyaCards() {
             <strong style={{ fontFamily: RZ, fontWeight: "400", fontSize: "29px", lineHeight: "1.25", display: "block" }}>{L(d.name.hi, d.name.en)}</strong>
             <span style={{ color: "#f3c877", fontWeight: "600", display: "block", marginTop: "4px" }}>{d.deg}</span>
             <span style={{ display: "block", fontWeight: "700", fontSize: "17px", marginTop: "4px" }}>{L(d.spec.hi, d.spec.en)}</span>
-            <span style={{ display: "block", lineHeight: "1.45", marginTop: "4px" }}>{L(d.role.hi, d.role.en)}</span>
             <span className="nv-celeb">{L(CELEB_LINE.hi, CELEB_LINE.en)}</span>
           </figcaption>
         </figure>

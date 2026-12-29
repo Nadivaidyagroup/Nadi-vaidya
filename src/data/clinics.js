@@ -109,9 +109,9 @@ export const NV_CLINICS = {
 
 // नए डिज़ाइन के वैद्य कार्ड — इसी क्रम में (owner)
 export const NV_DOCTORS = [
-  { src: "/nv/dr-ajit-singh-yadav.jpg", name: { hi: "डॉ. अजीत सिंह यादव", en: "Dr. Ajit Singh Yadav" }, deg: "BAMS", spec: { hi: "नाड़ी विशेषज्ञ", en: "Nadi specialist" }, role: { hi: "संस्थापक, 1989 से", en: "Founder, since 1989" } },
-  { src: "/nv/dr-saloni-yadav-vashist.jpg", name: { hi: "डॉ. सलोनी यादव वशिष्ठ", en: "Dr. Saloni Yadav Vashist" }, deg: "BAMS, MD (DN)", spec: { hi: "नाड़ी आहार एवं चिकित्सा विशेषज्ञ", en: "Nadi diet and therapy specialist" }, role: { hi: "आहार एवं जीवनशैली", en: "Diet and lifestyle" } },
-  { src: "/nv/dr-mohit-vashist.jpg", name: { hi: "डॉ. मोहित वशिष्ठ", en: "Dr. Mohit Vashist" }, deg: "BAMS, MD (AM)", spec: { hi: "नाड़ी चिकित्सा विशेषज्ञ", en: "Nadi therapy specialist" }, role: { hi: "मर्म विशेषज्ञ", en: "Marma specialist" } },
+  { src: "/nv/dr-ajit-singh-yadav.jpg", name: { hi: "डॉ. अजीत सिंह यादव", en: "Dr. Ajit Singh Yadav" }, deg: "BAMS", spec: { hi: "नाड़ी परीक्षा, आहार, विहार एवं चिकित्सा विशेषज्ञ", en: "Specialist in Nadi Pariksha, diet, lifestyle and therapy" }, role: { hi: "संस्थापक, 1989 से", en: "Founder, since 1989" } },
+  { src: "/nv/dr-saloni-yadav-vashist.jpg", name: { hi: "डॉ. सलोनी यादव वशिष्ठ", en: "Dr. Saloni Yadav Vashist" }, deg: "BAMS, MD (DN)", spec: { hi: "नाड़ी परीक्षा, आहार, विहार एवं चिकित्सा विशेषज्ञ", en: "Specialist in Nadi Pariksha, diet, lifestyle and therapy" }, role: { hi: "आहार एवं जीवनशैली", en: "Diet and lifestyle" } },
+  { src: "/nv/dr-mohit-vashist.jpg", name: { hi: "डॉ. मोहित वशिष्ठ", en: "Dr. Mohit Vashist" }, deg: "BAMS, MD (AM)", spec: { hi: "नाड़ी परीक्षा, आहार, विहार एवं चिकित्सा विशेषज्ञ", en: "Specialist in Nadi Pariksha, diet, lifestyle and therapy" }, role: { hi: "मर्म विशेषज्ञ", en: "Marma specialist" } },
 ];
 
 export const getClinic = (slug) => clinics.find((c) => c.slug === slug);
