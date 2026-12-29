@@ -1,0 +1,20 @@
+# केवल जाँच: main के अलावा किसी branch पर push होने पर website build होती है।
+# कुछ भी upload/deploy नहीं होता (deploy सिर्फ़ deploy.yml से, main पर)।
+name: Build check (no deploy)
+on:
+  push:
+    branches-ignore:
+      - main
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - run: ls dist dist/nv | head -40

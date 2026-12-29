@@ -1,0 +1,40 @@
+/* src/nv/nv.css — नया डिज़ाइन (owner का ZIP, 29 Dec 2026). सब class "nv-" से शुरू, ताकि पुराने पेज/Bootstrap से न टकराएँ. */
+.nv-root { font-family: Mukta, sans-serif; font-size: 18px; line-height: 1.6; color: #0b3b31; text-align: left; }
+.nv-root *, .nv-root *::before, .nv-root *::after { box-sizing: content-box; }
+.nv-root input, .nv-root button, .nv-root select, .nv-root textarea { box-sizing: border-box; }
+.nv-root p, .nv-root dl, .nv-root ol, .nv-root blockquote, .nv-root figure { margin: 1em 0; }
+.nv-root h1, .nv-root h2, .nv-root h3 { color: inherit; letter-spacing: normal; }
+.nv-root legend { width: auto; max-width: none; white-space: normal; }
+.nv-root img, .nv-root svg { vertical-align: baseline; }
+.nv-root svg:not(:root) { overflow: hidden; }
+.nv-root a { color: inherit; text-decoration: none; }
+.nv-root a:hover { color: inherit; text-decoration: underline !important; }
+.nv-root button { font-family: inherit; line-height: normal; cursor: pointer; text-transform: none; }
+.nv-root button:focus { outline: none; }
+.nv-root a:focus-visible, .nv-root button:focus-visible, .nv-root input:focus-visible,
+.nv-root textarea:focus-visible, .nv-root select:focus-visible { outline: 3px solid #d99a3c; outline-offset: 3px; }
+@keyframes nv-sway { 0%,100% { transform: rotate(-5deg) translateY(0) } 50% { transform: rotate(6deg) translateY(-22px) } }
+@keyframes nv-drift { 0%,100% { transform: translate(0,0) rotate(0) } 50% { transform: translate(-26px,30px) rotate(12deg) } }
+@keyframes nv-bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-14px) } }
+@keyframes nv-beat { from { stroke-dashoffset: 2200 } to { stroke-dashoffset: 0 } }
+@keyframes nv-glow { 0%,100% { opacity: .35 } 40% { opacity: .8 } 65% { opacity: .5 } }
+@keyframes nv-breathe { 0%,100% { transform: scale(1) } 50% { transform: scale(1.045) } }
+.nv-sway { animation: nv-sway 9s ease-in-out infinite } .nv-drift { animation: nv-drift 13s ease-in-out infinite }
+.nv-bob { animation: nv-bob 6s ease-in-out infinite } .nv-beat { animation: nv-beat 5s linear infinite }
+.nv-glow { animation: nv-glow 3.4s ease-in-out infinite } .nv-breathe { animation: nv-breathe 12s ease-in-out infinite }
+.nv-par { transform: translate(calc(var(--mx,0) * var(--d)), calc(var(--my,0) * var(--d))); transition: transform .5s ease-out }
+.nv-card { transition: transform .35s ease } .nv-card:hover { transform: translateY(-8px) }
+@media (max-width: 820px) {
+  .nv-rib { right: 0 !important; top: 205px !important; width: 100% !important; height: 430px !important;
+    -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent) }
+  .nv-ht { margin: 400px 0 0 !important; padding-top: 20px !important }
+  .nv-hero { min-height: 0 !important; flex-direction: column }
+  .nv-scene { position: relative !important; height: auto !important; aspect-ratio: 1.05 }
+  .nv-ghat { min-height: 0 !important } .nv-wideleaf { display: none !important }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nv-sway, .nv-drift, .nv-bob, .nv-beat, .nv-glow, .nv-breathe { animation: none } .nv-par, .nv-card { transition: none }
+}
+/* पुराने पेजों (About, Blog…) के ऊपर नया header */
+.nv-topbar { background: #cbd3b9; }
+.nv-topbar > div { max-width: 1280px; margin: 0 auto; padding: 20px 24px; }

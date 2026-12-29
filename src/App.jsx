@@ -29,13 +29,13 @@ import {
 import AdminRoutes from "./admin/AdminRoutes";
 
 /* MAIN PAGES */
-import Home from "./pages/Home.jsx";
+import NvHome from "./nv/pages/NvHome.jsx";
 import AboutUs from "./pages/AboutUs.jsx";
 import DoshaQuiz from "./pages/DoshaQuiz.jsx";
 import ContactUs from "./pages/ContactUs.jsx";
 
 /* CLINICS */
-import ClinicPage from "./pages/ClinicPage.jsx";
+import NvClinic from "./nv/pages/NvClinic.jsx";
 
 /* VISITOR COUNT */
 import SiteStats from "./components/SiteStats.jsx";
@@ -43,7 +43,7 @@ import SiteStats from "./components/SiteStats.jsx";
 /* HEALTH BLOG */
 import Blog from "./pages/Blog.jsx";
 import BlogPost from "./pages/BlogPost.jsx";
-import BookAppointment from "./pages/BookAppointment.jsx";
+import NvAppointment from "./nv/pages/NvAppointment.jsx";
 
 /* DOSHA DIET PAGES */
 import VataDiet from "./pages/VataDiet.jsx";
@@ -390,7 +390,7 @@ function AppRoutes() {
           {/* HOME */}
           <Route
             index
-            element={<Home />}
+            element={<NvHome />}
           />
 
           {/* ABOUT */}
@@ -414,17 +414,17 @@ function AppRoutes() {
           {/* CLINICS */}
           <Route
             path="karnal-clinic"
-            element={<ClinicPage slug="karnal-clinic" />}
+            element={<NvClinic place="karnal" />}
           />
 
                     <Route
             path="vrindavan-clinic"
-            element={<ClinicPage slug="vrindavan-clinic" />}
+            element={<NvClinic place="vrindavan" />}
           />
 
           <Route
             path="appointment"
-            element={<BookAppointment />}
+            element={<NvAppointment />}
           />
 
           {/* HEALTH BLOG */}

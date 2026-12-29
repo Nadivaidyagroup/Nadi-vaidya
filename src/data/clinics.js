@@ -72,10 +72,52 @@ export const clinics = [
   },
 ];
 
+// नाड़ी वैद्य OPD का दिन (place: "karnal" | "vrindavan" | "vrin")
+export const isOpdDay = (place, d) => (place === "karnal" ? d.getDate() <= 10 : d.getDate() > 10);
+
+// नए डिज़ाइन (29 Dec 2026) के पेजों की क्लीनिक जानकारी — होम, क्लीनिक पेज, अपॉइंटमेंट यहीं से पढ़ते हैं।
+export const PHONE = { label: "99922 42267", tel: "tel:+919992242267", wa: "https://wa.me/919992242267" };
+export const NV_CLINICS = {
+  karnal: {
+    key: "karnal", slug: "karnal-clinic", api: "karnal",
+    city: { hi: "करनाल", en: "Karnal" },
+    name: { hi: "आयुर वैद्य वेलनेस", en: "Ayur Vaidya Wellness" },
+    full: { hi: "आयुर वैद्य वेलनेस, करनाल", en: "Ayur Vaidya Wellness, Karnal" },
+    addr: { hi: "4, आर.के. पुरम, गली नंबर 10, करनाल – 132001, हरियाणा", en: "4, R.K. Puram, Gali No. 10, Karnal – 132001, Haryana" },
+    short: { hi: "4, आर.के. पुरम, गली नंबर 10, करनाल", en: "4, R.K. Puram, Gali No. 10, Karnal" },
+    days: { hi: "हर महीने 1 से 10", en: "1st to 10th of every month" },
+    daysLong: { hi: "हर महीने 1 से 10 तारीख़", en: "1st to 10th of every month" },
+    daysShort: { hi: "हर महीने 1 से 10", en: "1st to 10th" },
+    map: "https://maps.app.goo.gl/z2YwcKdLS9Q5JnwS9",
+    logo: "/nv/logo-ayur-vaidya-wellness.png", logoAlt: "Ayur Vaidya Wellness",
+  },
+  vrindavan: {
+    key: "vrindavan", slug: "vrindavan-clinic", api: "vrindavan",
+    city: { hi: "वृंदावन", en: "Vrindavan" },
+    name: { hi: "वृंदावन स्वास्थ्य सेवा केंद्र", en: "Vrindavan Swasthya Seva Kendra" },
+    full: { hi: "वृंदावन स्वास्थ्य सेवा केंद्र", en: "Vrindavan Swasthya Seva Kendra" },
+    addr: { hi: "शॉप नंबर 5, राधा रानी पैलेस, नज़दीक श्री राधा टीला, परिक्रमा मार्ग, वृंदावन, मथुरा – 281121", en: "Shop No. 5, Radha Rani Palace, near Shri Radha Teela, Parikrama Marg, Vrindavan, Mathura – 281121" },
+    addrHome: { hi: "शॉप नंबर 5, राधा रानी पैलेस, नज़दीक श्री राधा टीला, परिक्रमा मार्ग, वृंदावन – 281121", en: "Shop No. 5, Radha Rani Palace, near Shri Radha Teela, Parikrama Marg, Vrindavan – 281121" },
+    short: { hi: "राधा रानी पैलेस, श्री राधा टीला के पास, परिक्रमा मार्ग", en: "Radha Rani Palace, near Shri Radha Teela, Parikrama Marg" },
+    days: { hi: "हर महीने 11 से महीने के अंत तक", en: "11th to the end of every month" },
+    daysLong: { hi: "हर महीने 11 से महीने के अंत तक", en: "11th to the end of every month" },
+    daysShort: { hi: "11 से महीने के अंत तक", en: "11th to month end" },
+    map: "https://maps.app.goo.gl/CTKHXGrxZEyFbHdG9",
+    logo: "/nv/logo-vrindavan-swasthya-seva-kendra.png", logoAlt: "वृंदावन स्वास्थ्य सेवा केंद्र",
+  },
+};
+
+// नए डिज़ाइन के वैद्य कार्ड — इसी क्रम में (owner)
+export const NV_DOCTORS = [
+  { src: "/nv/dr-ajit-singh-yadav.jpg", name: { hi: "डॉ. अजीत सिंह यादव", en: "Dr. Ajit Singh Yadav" }, deg: "BAMS", role: { hi: "संस्थापक, 1989 से", en: "Founder, since 1989" } },
+  { src: "/nv/dr-saloni-yadav-vashist.jpg", name: { hi: "डॉ. सलोनी यादव वशिष्ठ", en: "Dr. Saloni Yadav Vashist" }, deg: "BAMS, MD (DN)", role: { hi: "आहार एवं जीवनशैली", en: "Diet and lifestyle" } },
+  { src: "/nv/dr-mohit-vashist.jpg", name: { hi: "डॉ. मोहित वशिष्ठ", en: "Dr. Mohit Vashist" }, deg: "BAMS, MD (AM)", role: { hi: "मर्म विशेषज्ञ", en: "Marma specialist" } },
+];
+
 export const getClinic = (slug) => clinics.find((c) => c.slug === slug);
 
 // आज की तारीख़ के हिसाब से नाड़ी वैद्य OPD किस क्लीनिक में है
-export const todaysClinic = (date = new Date()) =>
+export const todaysClinic = (date = new Date(Date.now() + (330 + new Date().getTimezoneOffset()) * 60000)) => // भारतीय समय
   date.getDate() <= 10 ? clinics[0] : clinics[1];
 
 // डॉक्टरों के नीचे दिखने वाली पंक्ति
