@@ -83,7 +83,7 @@ export default function NvHome() {
 <div style={{ position: "relative", width: "100%", maxWidth: "1280px", margin: "0 auto", padding: "20px 24px 56px", boxSizing: "border-box", display: "flex", flexDirection: "column" }}>
 <SiteHeader home />
 <div className="nv-ht" style={{ margin: "auto 0", padding: "64px 0 48px", maxWidth: "620px" }}>
-<h1 style={{ margin: "0", fontFamily: "'Rozha One', serif", fontWeight: "400", fontSize: "clamp(26px, 7.4vw, 58px)", lineHeight: "1.15", whiteSpace: "nowrap" }}>{t.h1}</h1>
+<h1 style={{ margin: "0", fontFamily: "'Rozha One', serif", fontWeight: "400", fontSize: en ? "clamp(20px, 5.6vw, 42px)" : "clamp(26px, 9.4vw, 58px)", lineHeight: "1.15", whiteSpace: "nowrap" }}>{t.h1}</h1>
 <HeartPulse labels={[L("वात", "Vata"), L("पित्त", "Pitta"), L("कफ", "Kapha")]} title={L("हृदय से उठी धारा नाड़ी में वात, पित्त और कफ बनकर बहती है", "The stream from the heart flows through the pulse as Vata, Pitta and Kapha")} />
 <p style={{ margin: "26px 0 0", fontSize: "22px", lineHeight: "1.55", maxWidth: "460px" }}>{t.sub}</p>
 <div className="nv-btnrow" style={{ marginTop: "34px" }}>
