@@ -28,7 +28,7 @@ Handoff notes for Claude. Owner talks in Hindi/Hinglish; reply in simple Hindi.
 - Booking: 15-min slots, 1 patient per slot, no closed days; WhatsApp + call also offered.
 - Karnal: AyurVaidya Wellness, 4 R.K. Puram, Gali No. 10, Kunjpura Road, Karnal 132001 — 99922 42267 (map pin https://maps.app.goo.gl/z2YwcKdLS9Q5JnwS9).
 - Vrindavan: Vrindavan Swasthya Seva Kendra, Shop No. 5, Radha Rani Palace, near Shri Radha Teela, Parikrama Marg, Vrindavan, Mathura 281121 — 99922 42267 (same number as Karnal for call + WhatsApp, owner's rule) (map pin https://maps.app.goo.gl/CTKHXGrxZEyFbHdG9).
-- Doctors: Dr. Ajit Singh Yadav (BAMS), Dr. Saloni Yadav Vashist (BAMS, MD (DN)), Dr. Mohit Vashist (BAMS, MD (AM)). English spelling "Vashist"; Hindi "वशिष्ठ".
+- Doctors: Dr. Ajit Singh Yadav (BAMS, नाड़ी विशेषज्ञ), Dr. Saloni Yadav Vashist (BAMS, MD (DN), नाड़ी आहार एवं चिकित्सा विशेषज्ञ), Dr. Mohit Vashist (BAMS, MD (AM), नाड़ी चिकित्सा विशेषज्ञ) — the specialty line sits under the degree in the vaidya cards (`spec` in NV_DOCTORS). English spelling "Vashist"; Hindi "वशिष्ठ".
 - Line under each vaidya (owner, 29 Dec 2026; `CELEB_LINE` in clinics.js, shown in every vaidya card `.nv-celeb` and on About Us): "अंतरराष्ट्रीय क्लाइंट्स, हॉलीवुड, बॉलीवुड, राजपरिवारों एवं शीर्ष व्यापारिक घरानों के परामर्शदाता". Photos of Dr. Saloni and Dr. Mohit replaced 29 Dec 2026 (public/nv/dr-*.jpg, src/assets/images/doctors/*, team/2.jpg + 3.jpg).
 
 ## Style rules
