@@ -178,11 +178,11 @@ export default function NvHome() {
 <section style={{ background: "#0a332b", color: "#0b3b31" }}>
 <div style={{ maxWidth: "1280px", margin: "0 auto", padding: "56px 24px 96px", boxSizing: "border-box", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 420px), 1fr))", gap: "24px" }}>
 {["karnal", "vrindavan"].map((k) => { const c = NV_CLINICS[k]; return (
-<article key={k} style={{ background: "#fff", borderRadius: "18px", padding: "30px" }}>
-<img src={c.logo} alt={c.logoAlt} style={{ height: "170px", width: "100%", objectFit: "contain" }} />
+<article key={k} className="nv-plaque" style={{ borderRadius: "22px", padding: "30px" }}>
+<img src={c.logoClear || c.logo} alt={c.logoAlt} style={{ height: "170px", width: "100%", objectFit: "contain" }} />
 <h3 style={{ margin: "18px 0 4px", fontFamily: "'Rozha One', serif", fontWeight: "400", fontSize: "32px", lineHeight: "1.25" }}>{L(c.full.hi, c.full.en)}</h3>
 <p style={{ margin: "0", fontWeight: "700", color: "#8a4b0c" }}>{L(c.days.hi, c.days.en)}</p><p style={{ margin: "6px 0 16px" }}>{L((c.addrHome || c.addr).hi, (c.addrHome || c.addr).en)}</p>
-<div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}><Link to={bookUrl(k)} onClick={() => rememberPlace(k)} style={{ background: "#0b3b31", color: "#fff", padding: "11px 22px", borderRadius: "9px", fontWeight: "700" }}>{t.book}</Link><Link to={"/" + c.slug} style={{ border: "1.5px solid #0b3b31", padding: "10px 22px", borderRadius: "9px", fontWeight: "700" }}>{t.full}</Link><a href={c.map} style={{ border: "1.5px solid #0b3b31", padding: "10px 22px", borderRadius: "9px", fontWeight: "700" }}>{t.map}</a></div>
+<div className="nv-btnrow nv-btnrow--3"><Link to={bookUrl(k)} onClick={() => rememberPlace(k)} className="nv-btn3d nv-btn3d--green nv-btn3d--sm">{t.book}</Link><Link to={"/" + c.slug} className="nv-btn3d nv-btn3d--ivory nv-btn3d--sm">{t.full}</Link><a href={c.map} className="nv-btn3d nv-btn3d--ivory nv-btn3d--sm">{t.map}</a></div>
 </article>); })}
 </div>
 </section>

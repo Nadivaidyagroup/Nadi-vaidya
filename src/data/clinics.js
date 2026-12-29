@@ -103,7 +103,7 @@ export const NV_CLINICS = {
     daysLong: { hi: "हर महीने 11 से महीने के अंत तक", en: "11th to the end of every month" },
     daysShort: { hi: "11 से महीने के अंत तक", en: "11th to month end" },
     map: "https://maps.app.goo.gl/CTKHXGrxZEyFbHdG9",
-    logo: "/nv/logo-vrindavan-swasthya-seva-kendra.png", logoAlt: "वृंदावन स्वास्थ्य सेवा केंद्र",
+    logo: "/nv/logo-vrindavan-swasthya-seva-kendra.png", logoAlt: "वृंदावन स्वास्थ्य सेवा केंद्र", logoClear: "/nv/logo-vrindavan-swasthya-seva-kendra-t.png",
   },
 };
 

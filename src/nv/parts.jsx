@@ -45,30 +45,27 @@ const HOME_NAV = [
   { href: "#clinics", hi: "क्लीनिक", en: "Clinics" },
 ];
 
-/** Header. home=true → होम पेज वाला (अंदर के links + "समय लीजिए"); बाकी सब पेज: active = "karnal" | "vrindavan" | "appointment" | undefined */
+/** Header (owner, 29 Dec 2026: सफ़ेद डिब्बा नहीं — logo एक हल्के काँच-जैसे पदक में, नीचे हल्के 3D बटन).
+ *  home=true → होम पेज वाले (अंदर के links + "समय लीजिए"); बाकी: active = "karnal" | "vrindavan" | "appointment" | undefined */
 export function SiteHeader({ home = false, active }) {
   const { L, flip } = useLang();
+  const logo = <img src="/nv/logo-nadi-vaidya.png" alt="Nadi Vaidya" style={{ display: "block", height: "52px", width: "110px", objectFit: "contain" }} />;
   return (
-    <header style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "10px 28px", background: "#fbfaf3", color: "#0b3b31", borderRadius: "14px", padding: "10px 14px 10px 22px" }}>
-      {home ? (
-        <img src="/nv/logo-nadi-vaidya.png" alt="Nadi Vaidya" style={{ height: "60px", width: "126px", objectFit: "contain" }} />
-      ) : (
-        <Link to="/" style={{ display: "block" }}><img src="/nv/logo-nadi-vaidya.png" alt="Nadi Vaidya" style={{ display: "block", height: "60px", width: "126px", objectFit: "contain" }} /></Link>
-      )}
-      <nav aria-label="Main" style={{ display: "flex", flexWrap: "wrap", gap: "0 26px", fontWeight: "600" }}>
+    <header className="nv-head">
+      {home ? <span className="nv-medal">{logo}</span> : <Link to="/" className="nv-medal">{logo}</Link>}
+      <nav aria-label="Main" className="nv-chips">
         {home
-          ? HOME_NAV.map((n) => <a key={n.href} href={n.href} style={{ padding: "9px 0" }}>{L(n.hi, n.en)}</a>)
+          ? HOME_NAV.map((n) => <a key={n.href} href={n.href} className="nv-chip">{L(n.hi, n.en)}</a>)
           : NAV.map((n) => (
-              <Link key={n.id} to={n.to} aria-current={active === n.id ? "page" : undefined}
-                style={{ padding: "9px 0", borderBottom: `3px solid ${active === n.id ? "#f7b563" : "transparent"}` }}>{L(n.hi, n.en)}</Link>
+              <Link key={n.id} to={n.to} aria-current={active === n.id ? "page" : undefined} className={"nv-chip" + (active === n.id ? " nv-chip--on" : "")}>{L(n.hi, n.en)}</Link>
             ))}
       </nav>
-      <div style={{ display: "flex", gap: "10px" }}>
-        <button type="button" onClick={flip} style={{ minHeight: "46px", padding: "0 18px", borderRadius: "9px", border: "1.5px solid #0b3b31", background: "transparent", color: "#0b3b31", fontWeight: "700", fontSize: "16px" }}>{L("English", "हिन्दी")}</button>
+      <div className="nv-head-act">
+        <button type="button" onClick={flip} className="nv-chip nv-chip--lang">{L("English", "हिन्दी")}</button>
         {home ? (
-          <Link to="/appointment" style={{ background: "#0b3b31", color: "#fbfaf3", padding: "9px 22px", borderRadius: "9px", fontWeight: "700" }}>{L("समय लीजिए", "Book a visit")}</Link>
+          <Link to="/appointment" className="nv-btn3d nv-btn3d--amber nv-btn3d--sm">{L("समय लीजिए", "Book a visit")}</Link>
         ) : (
-          <a href={PHONE.tel} style={{ background: "#0b3b31", color: "#fbfaf3", padding: "9px 22px", borderRadius: "9px", fontWeight: "700" }}>{PHONE.label}</a>
+          <a href={PHONE.tel} className="nv-btn3d nv-btn3d--green nv-btn3d--sm">{PHONE.label}</a>
         )}
       </div>
     </header>

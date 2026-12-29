@@ -68,3 +68,49 @@
 }
 .nv-root .nv-btn3d:active { box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 1px 0 rgba(0,0,0,.25), 0 4px 10px rgba(10,51,43,.2); }
 @media (prefers-reduced-motion: reduce) { .nv-root .nv-btn3d { transition: none; } }
+
+/* Header बिना सफ़ेद डिब्बे के (owner, 29 Dec 2026): काँच-जैसे हल्के, उभरे, सुनहरी किनारी वाले बटन */
+.nv-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 18px; color: #0b3b31; }
+.nv-root .nv-medal {
+  display: inline-flex; align-items: center; padding: 4px 18px; border-radius: 999px; text-decoration: none !important;
+  background: linear-gradient(180deg, rgba(255,255,255,.78), rgba(251,250,243,.55));
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border: 1px solid rgba(201,162,74,.55);
+  box-shadow: inset 0 1px 0 #fff, 0 4px 0 rgba(10,51,43,.14), 0 12px 26px rgba(10,51,43,.18);
+}
+.nv-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.nv-head-act { display: flex; gap: 10px; align-items: center; }
+.nv-root .nv-chip {
+  display: inline-flex; align-items: center; min-height: 42px; padding: 0 16px; border-radius: 999px;
+  font: 600 16px/1.2 Mukta, sans-serif; color: #0b3b31 !important; text-decoration: none !important; cursor: pointer;
+  background: linear-gradient(180deg, rgba(255,255,255,.72) 0%, rgba(251,250,243,.42) 100%);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  border: 1px solid rgba(201,162,74,.5);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.95), 0 3px 0 rgba(10,51,43,.16), 0 8px 18px rgba(10,51,43,.14);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.nv-root .nv-chip:hover { transform: translateY(-2px); }
+.nv-root .nv-chip:active { transform: translateY(2px); box-shadow: inset 0 1px 0 #fff, 0 1px 0 rgba(10,51,43,.2); }
+.nv-root .nv-chip--on {
+  background: linear-gradient(180deg, #1d5a4a, #0b3b31); color: #f7b563 !important; border-color: rgba(247,181,99,.7);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 0 3px 0 #041d17, 0 8px 18px rgba(10,51,43,.25);
+}
+.nv-root .nv-chip--lang { border-color: rgba(11,59,49,.45); }
+.nv-root .nv-btn3d--sm { min-height: 46px; padding: 0 20px; font-size: 16px; border-radius: 999px; }
+.nv-root .nv-btn3d--sm.nv-btn3d--amber { box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 4px 0 #b8762c, 0 10px 20px rgba(10,51,43,.25); }
+.nv-root .nv-btn3d--sm.nv-btn3d--green { box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 #041d17, 0 10px 20px rgba(10,51,43,.3); }
+.nv-root .nv-btn3d--sm.nv-btn3d--ivory { box-shadow: inset 0 1px 0 #fff, 0 4px 0 #a9b79c, 0 10px 20px rgba(10,51,43,.18); border: 1px solid rgba(201,162,74,.45); }
+@media (max-width: 560px) {
+  .nv-root .nv-chip { min-height: 38px; padding: 0 12px; font-size: 15px; }
+  .nv-chips { gap: 6px; }
+}
+/* गहरे hero (वृंदावन) पर भी पढ़ने लायक */
+.nv-head--dark .nv-chip:not(.nv-chip--on) { color: #0b3b31 !important; }
+
+/* क्लीनिक कार्ड: सफ़ेद नहीं, हल्का क्रीम-रेशमी, सुनहरी किनारी और उभार */
+.nv-plaque {
+  background: linear-gradient(165deg, #f7f4e6 0%, #ece9d5 60%, #e4e1c9 100%);
+  color: #0b3b31; border: 1px solid rgba(201,162,74,.45);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.9), 0 8px 0 rgba(4,29,23,.55), 0 26px 50px rgba(0,0,0,.32);
+}
+.nv-btnrow--3 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr)); max-width: none; gap: 12px; }
