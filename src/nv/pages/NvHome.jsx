@@ -2,6 +2,7 @@
 import { Fragment, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import axios from "axios";
+import { TbCalendarEvent, TbVideo } from "react-icons/tb";
 import { useLang } from "../lang.js";
 import { ist, todayPlace } from "../time.js";
 import { NvRoot, SiteHeader, SiteFooter, VaidyaCards, PulseLine, useParallax, NV_CLINICS, bookUrl, rememberPlace } from "../parts.jsx";
@@ -10,7 +11,7 @@ import { BlogGrid } from "../../components/BlogCards.jsx";
 
 const HI = {
 other: 'English', n1: 'नाड़ी विज्ञान', n2: 'हमारे वैद्य', n3: 'थेरेपी', n4: 'क्लीनिक', book: 'समय लीजिए',
-h1: 'जीवन की\nधारा,\nनाड़ी में।', sub: 'तीन उँगलियों से प्रकृति, दोष और अग्नि को समझने की पारंपरिक विद्या। करनाल, वृंदावन और ऑनलाइन।',
+h1: 'जीवन की\nधारा,\nनाड़ी में.', sub: 'तीन उँगलियों से प्रकृति, दोष और अग्नि को समझने की पारंपरिक विद्या। करनाल, वृंदावन और ऑनलाइन।',
 cta1: 'OPD अपॉइंटमेंट', cta2: 'वीडियो परामर्श · ₹500',
 d1: 'नाड़ी में तीन शक्तियाँ बोलती हैं', d2: 'वैद्य की हर उँगली एक दोष को पढ़ती है। शास्त्रों में हर दोष की चाल एक जीव जैसी बताई गई है।',
 v: 'वात', v1: 'तर्जनी · सर्प जैसी चाल', v2: 'गति, श्वास और तंत्रिका से जुड़ा दोष। नाड़ी टेढ़ी-मेढ़ी और चंचल।',
@@ -50,10 +51,15 @@ const TH = [
 ['विद्धकर्म','Viddhakarma','जोड़ों और कमर की जकड़न में सहायक।','Fine needling for stiff joints and back.','M38 8 14 32M14 32l-6 8M34 6l8 8M28 18l4 4M22 24l4 4'],
 ['एक्यूपंक्चर','Acupuncture','चुने हुए बिंदुओं पर सूक्ष्म सुइयाँ।','Very fine needles at chosen points.','M12 6v28M24 10v28M36 6v28M9 6h6M21 10h6M33 6h6M6 42c8-4 28-4 36 0'],
 ['योग एवं प्राणायाम','Yoga and Pranayama','शरीर, मन और श्वास का संतुलन।','Balance for body, mind and breath.','M24 6a4 4 0 1 0 .1 0M24 18v10M24 20c-5 2-9 6-13 11M24 20c5 2 9 6 13 11M8 40c6-10 26-10 32 0-10 2-22 2-32 0'],
-['आहार मार्गदर्शन','Diet guidance','आपकी प्रकृति के अनुसार भोजन और दिनचर्या।','Food and routine matched to your nature.','M6 24h36a18 18 0 0 1-36 0M24 24c0-8 4-14 12-16 0 8-4 14-12 16M24 24c0-6-3-11-10-13 0 7 3 12 10 13']
+['आहार मार्गदर्शन','Diet guidance','आपकी प्रकृति के अनुसार भोजन और दिनचर्या।','Food and routine matched to your nature.','M6 24h36a18 18 0 0 1-36 0M24 24c0-8 4-14 12-16 0 8-4 14-12 16M24 24c0-6-3-11-10-13 0 7 3 12 10 13'],
+['जलौका चिकित्सा','Jalauka (leech) therapy','चिकित्सकीय जोंक से रक्तमोक्षण की पारंपरिक विधि।','Traditional bloodletting with medicinal leeches.','M24 6c6 9 10 14 10 20a10 10 0 0 1-20 0c0-6 4-11 10-20M8 41c4-3 8-3 12 0s8 3 12 0 6-2 8-2'],
+['रक्तमोक्षण','Raktamokshana','दूषित रक्त निकालने की शास्त्रीय विधि।','Classical method of letting out vitiated blood.','M24 6c7 10 12 16 12 23a12 12 0 0 1-24 0c0-7 5-13 12-23M24 24v10M19 29h10'],
+['एक्यूप्रेशर','Acupressure','हाथों से चुने हुए बिंदुओं पर दबाव।','Hand pressure on chosen points.','M16 40V24a3 3 0 0 1 6 0v6M22 24V14a3 3 0 0 1 6 0v16M28 18a3 3 0 0 1 6 0v12c0 6-4 10-10 10h-2c-4 0-6-2-6-4M37 6a3 3 0 1 0 .1 0'],
+['कैटगट थेरेपी','Catgut therapy','बिंदुओं पर सूक्ष्म धागा, लंबे समय तक असर के लिए।','A fine thread at chosen points for a longer effect.','M8 38c6-6 7-14 15-14s8 8 15 2M38 8l3 3M36 10 23 23M31 6a3 3 0 1 0 .1 0'],
+['पीआरपी थेरेपी','PRP therapy','आपके अपने रक्त से तैयार प्लाज़्मा का उपयोग।','Uses plasma prepared from your own blood.','M17 6h14M20 6v28a4 4 0 0 0 8 0V6M20 22h8M12 42h24']
 ];
 const PAL = [['#0f4a3d','#f7f5e8','#d08a34'],['#a9bd8c','#0b3b31','#0f4a3d'],['#6b3a22','#fbf2e2','#c98a3e'],['#e8c689','#3b2210','#6b3a22']];
-const ORD = [0,1,2,3,2,3,0,1];
+const ORD = [0,1,2,3,2,3,0,1,2,3,0,1,2];
 
 export default function NvHome() {
   const { en, L } = useLang();
@@ -78,9 +84,9 @@ export default function NvHome() {
 <div className="nv-ht" style={{ margin: "auto 0", padding: "64px 0 48px", maxWidth: "560px" }}>
 <h1 style={{ margin: "0", fontFamily: "'Rozha One', serif", fontWeight: "400", fontSize: "clamp(56px, 7.4vw, 104px)", lineHeight: "1.1", whiteSpace: "pre-line" }}>{t.h1}</h1>
 <p style={{ margin: "26px 0 0", fontSize: "22px", lineHeight: "1.55", maxWidth: "460px" }}>{t.sub}</p>
-<div style={{ display: "flex", flexWrap: "wrap", gap: "12px", marginTop: "34px" }}>
-<Link to="/appointment" style={{ background: "#f7b563", color: "#0a332b", padding: "15px 30px", borderRadius: "9px", fontWeight: "700", fontSize: "19px" }}>{t.cta1}</Link>
-<a href="https://nadi-vaidya-smart-health.expo.app/consult" style={{ background: "#fbfaf3", padding: "15px 28px", borderRadius: "9px", fontWeight: "700", fontSize: "19px" }}>{t.cta2}</a>
+<div className="nv-btnrow" style={{ marginTop: "34px" }}>
+<Link to="/appointment" className="nv-btn3d nv-btn3d--amber"><TbCalendarEvent aria-hidden="true" className="nv-btn3d-ic" />{t.cta1}</Link>
+<a href="https://nadi-vaidya-smart-health.expo.app/consult?from=site" className="nv-btn3d nv-btn3d--ivory"><TbVideo aria-hidden="true" className="nv-btn3d-ic" />{t.cta2}</a>
 </div>
 </div>
 </div>
@@ -153,7 +159,6 @@ export default function NvHome() {
 </article>
 </Fragment>))}
 </div>
-<p style={{ margin: "28px 0 0", fontWeight: "600" }}>{t.more}</p>
 </div>
 </div>
 </section>

@@ -82,22 +82,21 @@ export function TopBar() {
   );
 }
 
-export function SiteFooter() {
+/** Footer (owner, 29 Dec 2026: हरा, "होम" लिंक भी). chat=true → नीचे जगह, ताकि तैरता चैट बटन लिंक न ढके */
+export function SiteFooter({ chat = false }) {
   const { L } = useLang();
+  const links = [["/", "होम", "Home"], ["/about-us", "हमारे बारे में", "About us"], ["/dosha-quiz", "दोष क्विज़", "Dosha quiz"], ["/blog", "स्वास्थ्य लेख", "Health blog"], ["/contact-us", "संपर्क", "Contact"]];
   return (
-    <footer className="nv-root" style={{ background: "#f7b563", color: "#0a332b" }}>
+    <footer className="nv-root" style={{ background: "#0a332b", color: "#f4f3e6", borderTop: "4px solid #f7b563" }}>
       <div style={{ maxWidth: "1280px", margin: "0 auto", padding: "60px 24px", boxSizing: "border-box", display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "26px" }}>
-        <p style={{ margin: "0", fontFamily: RZ, fontWeight: "400", fontSize: "clamp(32px, 4vw, 56px)", lineHeight: "1.25" }}>{L("घर-घर नाड़ी, घर-घर आयुर्वेद", "A pulse in every home, Ayurveda in every home")}</p>
-        <div style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}>
-          <a href={PHONE.wa} style={{ background: "#0a332b", color: "#f4f3e6", padding: "14px 28px", borderRadius: "9px", fontWeight: "700", fontSize: "19px" }}>WhatsApp</a>
-          <a href={PHONE.tel} style={{ border: "1.5px solid #0a332b", padding: "13px 28px", borderRadius: "9px", fontWeight: "700", fontSize: "19px" }}>{PHONE.label}</a>
+        <p style={{ margin: "0", fontFamily: RZ, fontWeight: "400", fontSize: "clamp(32px, 4vw, 56px)", lineHeight: "1.25", color: "#fbfaf3" }}>{L("घर-घर नाड़ी, घर-घर आयुर्वेद", "A pulse in every home, Ayurveda in every home")}</p>
+        <div className="nv-btnrow" style={{ flex: "1 1 340px", maxWidth: "460px" }}>
+          <a href={PHONE.wa} className="nv-btn3d nv-btn3d--amber">WhatsApp</a>
+          <a href={PHONE.tel} className="nv-btn3d nv-btn3d--outline">{PHONE.label}</a>
         </div>
       </div>
-      <nav aria-label="More" style={{ maxWidth: "1280px", margin: "0 auto", padding: "0 24px 34px", boxSizing: "border-box", display: "flex", flexWrap: "wrap", gap: "4px 28px", fontWeight: "600" }}>
-        <Link to="/about-us" style={{ padding: "9px 0" }}>{L("हमारे बारे में", "About us")}</Link>
-        <Link to="/dosha-quiz" style={{ padding: "9px 0" }}>{L("दोष क्विज़", "Dosha quiz")}</Link>
-        <Link to="/blog" style={{ padding: "9px 0" }}>{L("स्वास्थ्य लेख", "Health blog")}</Link>
-        <Link to="/contact-us" style={{ padding: "9px 0" }}>{L("संपर्क", "Contact")}</Link>
+      <nav aria-label="More" style={{ maxWidth: "1280px", margin: "0 auto", padding: chat ? "0 24px 110px" : "0 24px 34px", boxSizing: "border-box", display: "flex", flexWrap: "wrap", gap: "4px 28px", fontWeight: "600", borderTop: "1px solid #2b6355", paddingTop: "18px" }}>
+        {links.map(([to, hi, en]) => <Link key={to} to={to} style={{ padding: "9px 0", color: "#f3c877" }}>{L(hi, en)}</Link>)}
       </nav>
     </footer>
   );

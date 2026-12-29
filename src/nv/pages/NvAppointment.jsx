@@ -211,7 +211,7 @@ export default function NvAppointment() {
           </form>
         )}
         {!clinic && (
-          <div><h2 style={{ margin: "0 0 8px", fontFamily: RZ, fontWeight: "400", fontSize: "34px", lineHeight: "1.3" }}>{t.vd1}</h2><p style={{ margin: "0 0 22px", fontSize: "19px", maxWidth: "520px" }}>{t.vd2}</p><a href="https://nadi-vaidya-smart-health.expo.app/consult" style={{ display: "inline-block", background: "#f7b563", color: "#0a332b", padding: "15px 30px", borderRadius: "9px", fontWeight: "700", fontSize: "19px" }}>{t.vd3}</a></div>
+          <div><h2 style={{ margin: "0 0 8px", fontFamily: RZ, fontWeight: "400", fontSize: "34px", lineHeight: "1.3" }}>{t.vd1}</h2><p style={{ margin: "0 0 22px", fontSize: "19px", maxWidth: "520px" }}>{t.vd2}</p><a href="https://nadi-vaidya-smart-health.expo.app/consult?from=site" style={{ display: "inline-block", background: "#f7b563", color: "#0a332b", padding: "15px 30px", borderRadius: "9px", fontWeight: "700", fontSize: "19px" }}>{t.vd3}</a></div>
         )}
       </>
     );

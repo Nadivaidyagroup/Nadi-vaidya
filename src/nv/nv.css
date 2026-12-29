@@ -38,3 +38,33 @@
 /* पुराने पेजों (About, Blog…) के ऊपर नया header */
 .nv-topbar { background: #cbd3b9; }
 .nv-topbar > div { max-width: 1280px; margin: 0 auto; padding: 20px 24px; }
+
+/* 3D बटन (owner, 29 Dec 2026): उभरे हुए, नीचे मोटी परत; दबाने पर नीचे बैठते हैं। */
+.nv-btnrow { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 16px; max-width: 520px; }
+.nv-root .nv-btn3d {
+  position: relative; display: flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 62px; padding: 0 22px; border-radius: 16px; box-sizing: border-box;
+  font-weight: 700; font-size: 19px; line-height: 1.2; text-align: center; text-decoration: none !important;
+  transform: translateY(0); transition: transform .15s ease, box-shadow .15s ease; -webkit-tap-highlight-color: transparent;
+}
+.nv-root a.nv-btn3d:hover { text-decoration: none !important; transform: translateY(-2px); }
+.nv-root .nv-btn3d:active { transform: translateY(5px); }
+.nv-btn3d-ic { width: 26px; height: 26px; flex: none; stroke-width: 1.9; }
+.nv-root .nv-btn3d--amber {
+  background: linear-gradient(180deg, #ffd596 0%, #f7b563 52%, #eea24e 100%); color: #0a332b !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.7), inset 0 -2px 0 rgba(0,0,0,.06), 0 6px 0 #b8762c, 0 14px 26px rgba(10,51,43,.30);
+}
+.nv-root .nv-btn3d--ivory {
+  background: linear-gradient(180deg, #ffffff 0%, #fbfaf3 55%, #ebeadb 100%); color: #0b3b31 !important;
+  box-shadow: inset 0 1px 0 #fff, 0 6px 0 #a9b79c, 0 14px 26px rgba(10,51,43,.22);
+}
+.nv-root .nv-btn3d--green {
+  background: linear-gradient(180deg, #1d5a4a 0%, #0b3b31 55%, #082c24 100%); color: #fbfaf3 !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 6px 0 #041d17, 0 14px 26px rgba(10,51,43,.35);
+}
+.nv-root .nv-btn3d--outline {
+  background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,0)); color: #fbfaf3 !important;
+  border: 1.5px solid rgba(251,250,243,.7); box-shadow: 0 6px 0 rgba(0,0,0,.35), 0 14px 26px rgba(0,0,0,.25);
+}
+.nv-root .nv-btn3d:active { box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 1px 0 rgba(0,0,0,.25), 0 4px 10px rgba(10,51,43,.2); }
+@media (prefers-reduced-motion: reduce) { .nv-root .nv-btn3d { transition: none; } }

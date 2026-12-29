@@ -17,7 +17,7 @@ export default function Layout() {
       <main className="nv-legacy">
         <Outlet />
       </main>
-      <SiteFooter />
+      <SiteFooter chat />
       <FloatingContactButtons />
     </>
   );

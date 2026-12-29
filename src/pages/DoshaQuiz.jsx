@@ -12,9 +12,9 @@ import {
 
 import "./doshaQuiz.css";
 
-import vataImg from "../assets/images/vata.png";
-import pittaImg from "../assets/images/pitta.png";
-import kaphaImg from "../assets/images/kapha.png";
+const vataImg = "/nv/vata-still.webp";
+const pittaImg = "/nv/pitta-still.webp";
+const kaphaImg = "/nv/kapha-still.webp";
 
 import doshaQuestions from "../data/doshaQuestions";
 
@@ -314,7 +314,7 @@ export default function DoshaQuiz() {
       <main className="dosha-page">
 
         {/* HERO */}
-        <section className="dosha-hero">
+        <section className="dosha-hero nv-root">
 
           <div className="container">
 
@@ -336,7 +336,7 @@ export default function DoshaQuiz() {
             {!startQuiz && (
 
               <button
-                className="start-btn"
+                className="start-btn nv-btn3d nv-btn3d--amber"
                 onClick={() =>
                   setStartQuiz(true)
                 }
@@ -352,84 +352,8 @@ export default function DoshaQuiz() {
 
         </section>
 
-        {/* DOSHA INFO */}
-        {!startQuiz && (
-
-          <section className="dosha-info-section">
-
-            <div className="container dosha-grid">
-
-              {/* VATA */}
-              <article className="dosha-card">
-
-                <img
-                  src={vataImg}
-                  alt="
-                  Vata Dosha Ayurveda Body Type
-                  "
-                  loading="lazy"
-                />
-
-                <h2>
-                  VATA DOSHA
-                </h2>
-
-                <p>
-                  Air + Ether energy.
-                  Creative, active and energetic personality.
-                </p>
-
-              </article>
-
-              {/* PITTA */}
-              <article className="dosha-card">
-
-                <img
-                  src={pittaImg}
-                  alt="
-                  Pitta Dosha Ayurveda Body Type
-                  "
-                  loading="lazy"
-                />
-
-                <h2>
-                  PITTA DOSHA
-                </h2>
-
-                <p>
-                  Fire + Water energy.
-                  Sharp mind and leadership qualities.
-                </p>
-
-              </article>
-
-              {/* KAPHA */}
-              <article className="dosha-card">
-
-                <img
-                  src={kaphaImg}
-                  alt="
-                  Kapha Dosha Ayurveda Body Type
-                  "
-                  loading="lazy"
-                />
-
-                <h2>
-                  KAPHA DOSHA
-                </h2>
-
-                <p>
-                  Earth + Water energy.
-                  Stable, calm and grounded personality.
-                </p>
-
-              </article>
-
-            </div>
-
-          </section>
-
-        )}
+        {/* DOSHA INFO — होम पेज जैसे 3D वात-पित्त-कफ (owner, 29 Dec 2026) */}
+        {!startQuiz && <DoshaTrio onStart={() => setStartQuiz(true)} />}
 
         {/* QUIZ */}
         {startQuiz &&
@@ -722,4 +646,39 @@ export default function DoshaQuiz() {
 
   );
 
+}
+
+/* होम पेज वाले 3D जीव (वात = सर्प, पित्त = मेंढक, कफ = हंस), उभरे हुए 3D कार्ड में */
+const TRIO = [
+  { k: "vata", hi: "वात", en: "Vata", c: "#8fd0e0", f: "तर्जनी · सर्प जैसी चाल", fe: "Index finger · moves like a snake", t: "गति, श्वास और तंत्रिका से जुड़ा दोष। नाड़ी टेढ़ी-मेढ़ी और चंचल।", te: "Air + Ether. Creative, active and energetic." },
+  { k: "pitta", hi: "पित्त", en: "Pitta", c: "#f7b563", f: "मध्यमा · मेंढक जैसी चाल", fe: "Middle finger · jumps like a frog", t: "पाचन, ताप और अग्नि से जुड़ा दोष। नाड़ी तेज़ और उछलती हुई।", te: "Fire + Water. Sharp mind, leadership." },
+  { k: "kapha", hi: "कफ", en: "Kapha", c: "#93dca0", f: "अनामिका · हंस जैसी चाल", fe: "Ring finger · glides like a swan", t: "स्थिरता, बल और पोषण से जुड़ा दोष। नाड़ी धीमी और स्थिर।", te: "Earth + Water. Stable, calm and grounded." },
+];
+function DoshaTrio({ onStart }) {
+  return (
+    <section className="nv-root dq-trio" style={{ background: "#0a332b", color: "#f4f3e6", padding: "72px 0 84px" }}>
+      <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 20px", boxSizing: "border-box" }}>
+        <h2 style={{ margin: 0, textAlign: "center", fontFamily: "'Rozha One', serif", fontWeight: 400, fontSize: "clamp(34px, 5vw, 60px)", lineHeight: 1.15, color: "#fbfaf3" }}>नाड़ी में तीन शक्तियाँ</h2>
+        <p style={{ margin: "10px auto 44px", textAlign: "center", maxWidth: 560, color: "#cfdccb" }}>Three forces in the pulse — जानिए आपकी प्रकृति में कौन-सा दोष प्रमुख है।</p>
+        <div className="dq-grid">
+          {TRIO.map((d, i) => (
+            <article key={d.k} className="dq-card" style={{ "--dq": d.c }}>
+              <picture className="nv-bob" style={{ display: "block", animationDelay: `${-2 * i}s` }}>
+                <source media="(prefers-reduced-motion: reduce)" srcSet={`/nv/${d.k}-still.webp`} />
+                <img src={`/nv/${d.k}.webp`} alt={`${d.en} dosha`} loading="lazy" style={{ display: "block", width: 230, height: 230, margin: "-70px auto 0" }} />
+              </picture>
+              <h3 style={{ margin: "4px 0 0", fontFamily: "'Rozha One', serif", fontWeight: 400, fontSize: 46, lineHeight: 1.15, color: d.c }}>{d.hi} <span style={{ fontSize: 20, color: "#cfdccb", fontFamily: "Mukta, sans-serif" }}>{d.en} dosha</span></h3>
+              <p style={{ margin: "6px 0 2px", fontWeight: 700, color: "#fbfaf3" }}>{d.f}</p>
+              <p style={{ margin: "0 0 10px", fontSize: 14, color: "#9fb5a8" }}>{d.fe}</p>
+              <p style={{ margin: 0, color: "#cfdccb" }}>{d.t}</p>
+              <p style={{ margin: "4px 0 0", fontSize: 14, color: "#9fb5a8" }}>{d.te}</p>
+            </article>
+          ))}
+        </div>
+        <div style={{ display: "flex", justifyContent: "center", marginTop: 48 }}>
+          <button type="button" onClick={onStart} className="nv-btn3d nv-btn3d--amber" style={{ minWidth: 280, border: 0 }}>अपना दोष जानें · Start Dosha Quiz</button>
+        </div>
+      </div>
+    </section>
+  );
 }
