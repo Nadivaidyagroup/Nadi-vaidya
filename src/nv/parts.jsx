@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { useLang, put } from "./lang.js";
 import { ist, iso, firstDay, MH, ME, WH, WE } from "./time.js";
-import { isOpdDay, NV_DOCTORS, PHONE, NV_CLINICS } from "../data/clinics.js";
+import { isOpdDay, NV_DOCTORS, PHONE, NV_CLINICS, CELEB_LINE } from "../data/clinics.js";
 import "./nv.css";
 
 const RZ = "'Rozha One', serif";
@@ -112,6 +112,7 @@ export function VaidyaCards() {
             <strong style={{ fontFamily: RZ, fontWeight: "400", fontSize: "29px", lineHeight: "1.25", display: "block" }}>{L(d.name.hi, d.name.en)}</strong>
             <span style={{ color: "#f3c877", fontWeight: "600", display: "block", marginTop: "4px" }}>{d.deg}</span>
             <span style={{ display: "block", lineHeight: "1.45", marginTop: "4px" }}>{L(d.role.hi, d.role.en)}</span>
+            <span className="nv-celeb">{L(CELEB_LINE.hi, CELEB_LINE.en)}</span>
           </figcaption>
         </figure>
       ))}

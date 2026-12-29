@@ -196,3 +196,6 @@
   .nv-hstack { display: contents; }
   .nv-hstack > h1 { order: 1; } .nv-hstack > .nvh { order: 2; } .nv-ht > p { order: 3; } .nv-hstack > .nv-btnrow { order: 4; }
 }
+
+/* वैद्य कार्ड: नाम के नीचे परामर्शदाता वाली पंक्ति (owner, 29 Dec 2026) */
+.nv-celeb { display: block; margin: 14px auto 0; padding-top: 12px; max-width: 290px; border-top: 1px solid rgba(243,200,119,.35); color: #f3c877; font-size: 15px; font-weight: 500; line-height: 1.5; }

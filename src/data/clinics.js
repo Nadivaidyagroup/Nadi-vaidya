@@ -122,8 +122,8 @@ export const todaysClinic = (date = new Date(Date.now() + (330 + new Date().getT
 
 // डॉक्टरों के नीचे दिखने वाली पंक्ति
 export const CELEB_LINE = {
-  hi: "बॉलीवुड, शीर्ष व्यापारिक घरानों एवं राजपरिवारों के परामर्शदाता",
-  en: "Consultant to Bollywood, Top Business & Royal Families",
+  hi: "अंतरराष्ट्रीय क्लाइंट्स, हॉलीवुड, बॉलीवुड, राजपरिवारों एवं शीर्ष व्यापारिक घरानों के परामर्शदाता",
+  en: "Consultant to international clients, Hollywood, Bollywood, royal families and top business houses",
 };
 
 export const doctors = [
