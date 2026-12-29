@@ -6,13 +6,13 @@
   background:
   linear-gradient(
     180deg,
-    #fffdf8 0%,
+    #fbfaf3 0%,
     #fff8f1 100%
   );
 
   overflow:hidden;
 
-  color:#1f2937;
+  color:#0b3b31;
 }
 
 /* =========================================
@@ -115,7 +115,7 @@
 
   border:1px solid #fed7aa;
 
-  color:#ea580c;
+  color:#8a4b0c;
 
   font-size:14px;
   font-weight:700;
@@ -134,7 +134,7 @@
 
   font-weight:900;
 
-  color:#111827;
+  color:#0b3b31;
 }
 
 .heal-hero h1 span{
@@ -143,8 +143,8 @@
   background:
   linear-gradient(
     135deg,
-    #ea580c,
-    #fb923c
+    #8a4b0c,
+    #8a4b0c
   );
 
 
@@ -160,7 +160,7 @@
 
   line-height:1.9;
 
-  color:#5b6472;
+  color:#47645a;
 }
 
 .heal-hero-buttons{
@@ -187,8 +187,8 @@
   background:
   linear-gradient(
     135deg,
-    #ea580c,
-    #f97316
+    #8a4b0c,
+    #8a4b0c
   );
 
   color:#ffffff;
@@ -223,7 +223,7 @@
 
   border:1px solid #fed7aa;
 
-  color:#1f2937;
+  color:#0b3b31;
 
   text-decoration:none;
 
@@ -264,7 +264,7 @@
 
   background:#fff7ed;
 
-  color:#ea580c;
+  color:#8a4b0c;
 
   font-size:14px;
   font-weight:700;
@@ -280,7 +280,7 @@
 
   font-weight:900;
 
-  color:#111827;
+  color:#0b3b31;
 }
 
 .heal-section-title p{
@@ -288,7 +288,7 @@
 
   line-height:1.9;
 
-  color:#5b6472;
+  color:#47645a;
 }
 
 /* =========================================
@@ -379,7 +379,7 @@
 
   margin-bottom:24px;
 
-  color:#111827;
+  color:#0b3b31;
 }
 
 .heal-card ul{
@@ -396,7 +396,7 @@
 
   margin-bottom:16px;
 
-  color:#5b6472;
+  color:#47645a;
 
   line-height:1.8;
 }
@@ -409,7 +409,7 @@
   left:0;
   top:0;
 
-  color:#f97316;
+  color:#8a4b0c;
 
   font-size:14px;
 }
@@ -434,8 +434,8 @@
   background:
   linear-gradient(
     135deg,
-    #ea580c,
-    #fb923c
+    #8a4b0c,
+    #8a4b0c
   );
 
   display:flex;
@@ -528,7 +528,7 @@
 
   background:#ffffff;
 
-  color:#ea580c;
+  color:#8a4b0c;
 
   text-decoration:none;
 

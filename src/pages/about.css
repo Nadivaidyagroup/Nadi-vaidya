@@ -5,10 +5,10 @@ ABOUT PAGE
 :root {
 
   --primary:
-    #727450;
+    #0b3b31;
 
   --dark:
-    #4f5137;
+    #0b3b31;
 
   --light:
     #f7f8f3;
@@ -17,10 +17,10 @@ ABOUT PAGE
     #ffffff;
 
   --text:
-    #1f2937;
+    #0b3b31;
 
   --gray:
-    #6b7280;
+    #47645a;
 
 }
 
@@ -47,8 +47,8 @@ HERO
   background:
     linear-gradient(
       135deg,
-      #4f5137,
-      #727450
+      #0b3b31,
+      #0b3b31
     );
 
   overflow: hidden;
@@ -293,7 +293,7 @@ CONTENT
   border-radius: 999px;
 
   background:
-    rgba(114,116,80,0.10);
+    rgba(11, 59, 49,0.10);
 
   color:
     var(--primary);
@@ -651,8 +651,8 @@ CONTACT
   background:
     linear-gradient(
       135deg,
-      #727450,
-      #4f5137
+      #0b3b31,
+      #0b3b31
     );
 
   color:

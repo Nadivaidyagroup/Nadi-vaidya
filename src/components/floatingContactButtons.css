@@ -54,7 +54,7 @@ NOTIFICATION
 
   background: white;
 
-  color: #111827;
+  color: #0b3b31;
 
   padding: 14px 18px;
 
@@ -130,8 +130,8 @@ MAIN BUTTON
   background:
     linear-gradient(
       135deg,
-      #111827,
-      #1f2937
+      #0b3b31,
+      #0b3b31
     );
 
   transform:
@@ -310,7 +310,7 @@ TOP
 
   font-size: 18px;
 
-  color: #111827;
+  color: #0b3b31;
 
 }
 
@@ -320,7 +320,7 @@ TOP
 
   font-size: 13px;
 
-  color: #6b7280;
+  color: #47645a;
 
 }
 
@@ -455,7 +455,7 @@ CARD
 
   font-weight: 700;
 
-  color: #111827;
+  color: #0b3b31;
 
 }
 
@@ -467,7 +467,7 @@ CARD
 
   font-size: 13px;
 
-  color: #6b7280;
+  color: #47645a;
 
 }
 

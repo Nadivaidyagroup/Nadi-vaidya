@@ -18,7 +18,7 @@
   linear-gradient(
     135deg,
     #8b5e3c,
-    #5c3b28
+    #0b3b31
   );
   color:#fff;
   text-align:center;
@@ -71,7 +71,7 @@
 }
 
 .intro-card{
-  background:#fffdf8;
+  background:#fbfaf3;
   border-radius:35px;
   padding:50px;
   display:grid;
@@ -85,7 +85,7 @@
 .intro-left h2{
   font-size:40px;
   margin-bottom:20px;
-  color:#5c3b28;
+  color:#0b3b31;
 }
 
 .intro-left p{
@@ -107,7 +107,7 @@
   font-weight:600;
   text-align:center;
   color:#7a5336;
-  border:1px solid #ead8c5;
+  border:1px solid #c3cfba;
 }
 
 /* FOODS */
@@ -234,14 +234,14 @@
   border-radius:35px;
   box-shadow:
   0 20px 60px rgba(70,40,10,0.08);
-  border:1px solid #ead8c5;
+  border:1px solid #c3cfba;
 }
 
 .tips-box h2{
   text-align:center;
   font-size:42px;
   margin-bottom:45px;
-  color:#5c3b28;
+  color:#0b3b31;
 }
 
 .tips-grid{

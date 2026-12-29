@@ -1,14 +1,14 @@
 /* src/pages/clinic.css — क्लीनिक पेज और होम के क्लीनिक सेक्शन */
 
-.clinic-page { background: var(--main-soft, #f5f6ef); padding-bottom: 48px; }
+.clinic-page { background: var(--main-soft, #f1f0e2); padding-bottom: 48px; }
 
 .clinic-hero {
-  background: linear-gradient(135deg, #4f5137 0%, #727450 100%);
+  background: linear-gradient(135deg, #0b3b31 0%, #0b3b31 100%);
   color: #fff;
   padding: 56px 0 48px;
 }
 .clinic-eyebrow {
-  color: #e9d9b4;
+  color: #f3c877;
   font-size: 14px;
   letter-spacing: .04em;
   margin: 0 0 8px;
@@ -25,7 +25,7 @@
   display: block;
   font-size: .6em;
   font-weight: 500;
-  color: #f1e6cc;
+  color: #f3c877;
   margin-top: 6px;
 }
 .clinic-lead { max-width: 720px; font-size: 17px; line-height: 1.7; margin: 0; opacity: .95; }
@@ -40,16 +40,16 @@
 
 .clinic-card {
   background: #fff;
-  border: 1px solid var(--main-border, #dcdccf);
+  border: 1px solid var(--main-border, #c3cfba);
   border-radius: 18px;
   padding: 22px 22px 20px;
   box-shadow: 0 10px 30px rgba(31, 36, 24, .08);
   display: flex;
   flex-direction: column;
 }
-.clinic-card-city { color: #8a6d2f; font-weight: 600; font-size: 14px; margin: 0 0 4px; }
-.clinic-card-name { color: var(--main-dark, #4f5137); font-size: 24px; margin: 0; font-weight: 700; }
-.clinic-card-namehi { color: #6b6b5a; margin: 2px 0 14px; }
+.clinic-card-city { color: #8a4b0c; font-weight: 600; font-size: 14px; margin: 0 0 4px; }
+.clinic-card-name { color: var(--main-dark, #0b3b31); font-size: 24px; margin: 0; font-weight: 700; }
+.clinic-card-namehi { color: #47645a; margin: 2px 0 14px; }
 
 .clinic-facts { list-style: none; padding: 0; margin: 0 0 16px; }
 .clinic-facts li {
@@ -60,8 +60,8 @@
   align-items: flex-start;
 }
 .clinic-facts li > span { font-size: 20px; line-height: 1.3; }
-.clinic-facts strong { display: block; color: var(--text-dark, #1f2418); font-weight: 600; font-size: 15px; line-height: 1.5; }
-.clinic-facts small { display: block; color: #6b6b5a; font-size: 14px; line-height: 1.5; }
+.clinic-facts strong { display: block; color: var(--text-dark, #0b3b31); font-weight: 600; font-size: 15px; line-height: 1.5; }
+.clinic-facts small { display: block; color: #47645a; font-size: 14px; line-height: 1.5; }
 .clinic-facts a { text-decoration: none; color: inherit; }
 
 .clinic-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
@@ -76,23 +76,23 @@
   white-space: nowrap;
 }
 .clinic-btn-wa { background: #1e9e53; color: #fff !important; }
-.clinic-btn-call { background: var(--main-dark, #4f5137); color: #fff !important; }
-.clinic-btn-map { background: #fff; color: var(--main-dark, #4f5137) !important; border: 1.5px solid var(--main-dark, #4f5137); }
+.clinic-btn-call { background: var(--main-dark, #0b3b31); color: #fff !important; }
+.clinic-btn-map { background: #fff; color: var(--main-dark, #0b3b31) !important; border: 1.5px solid var(--main-dark, #0b3b31); }
 .clinic-btn:hover { opacity: .9; }
 
-.clinic-more { margin-top: 14px; font-weight: 600; color: #8a6d2f; text-decoration: none; }
+.clinic-more { margin-top: 14px; font-weight: 600; color: #8a4b0c; text-decoration: none; }
 
 .clinic-map {
   border-radius: 18px;
   overflow: hidden;
-  border: 1px solid var(--main-border, #dcdccf);
+  border: 1px solid var(--main-border, #c3cfba);
   min-height: 340px;
-  background: #e9e9df;
+  background: #f1f0e2;
 }
 .clinic-map iframe { width: 100%; height: 100%; min-height: 340px; border: 0; display: block; }
 
 .clinic-section { margin-top: 40px; }
-.clinic-section h2 { color: var(--main-dark, #4f5137); font-size: 26px; font-weight: 700; margin: 0 0 16px; }
+.clinic-section h2 { color: var(--main-dark, #0b3b31); font-size: 26px; font-weight: 700; margin: 0 0 16px; }
 
 .clinic-steps { padding-left: 20px; margin: 0; }
 .clinic-steps li { margin-bottom: 10px; line-height: 1.7; font-size: 16px; }
@@ -104,7 +104,7 @@
   background: #fff;
   border-radius: 16px;
   overflow: hidden;
-  border: 1px solid var(--main-border, #dcdccf);
+  border: 1px solid var(--main-border, #c3cfba);
   display: flex;
   flex-direction: column;
 }
@@ -114,25 +114,25 @@
 }
 .doctor-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: top; display: block; }
 .doctor-card figcaption { padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; }
-.doctor-card strong { color: var(--text-dark, #1f2418); font-size: 16px; }
-.doctor-card span { color: #8a6d2f; font-weight: 600; font-size: 14px; }
-.doctor-card small { color: #6b6b5a; font-size: 13px; line-height: 1.5; }
+.doctor-card strong { color: var(--text-dark, #0b3b31); font-size: 16px; }
+.doctor-card span { color: #8a4b0c; font-weight: 600; font-size: 14px; }
+.doctor-card small { color: #47645a; font-size: 13px; line-height: 1.5; }
 
-.clinic-note { color: #6b6b5a; font-size: 14px; margin-top: 12px; }
+.clinic-note { color: #47645a; font-size: 14px; margin-top: 12px; }
 .clinic-disclaimer {
   font-size: 14px;
-  color: #6b6b5a;
-  border-left: 3px solid #c7a86d;
+  color: #47645a;
+  border-left: 3px solid #f7b563;
   padding-left: 12px;
   margin: 0 0 16px;
 }
-.clinic-other a { font-weight: 600; color: var(--main-dark, #4f5137); }
+.clinic-other a { font-weight: 600; color: var(--main-dark, #0b3b31); }
 
 /* ===== होम पेज ===== */
 .home-clinic-hero {
   position: relative;
   color: #fff;
-  background: #2f3123;
+  background: #0a332b;
   overflow: hidden;
 }
 .home-clinic-hero::before {
@@ -144,7 +144,7 @@
 }
 .home-clinic-hero .container { position: relative; padding: 72px 15px 64px; }
 .home-clinic-hero h1 { font-size: clamp(30px, 5.4vw, 52px); line-height: 1.15; font-weight: 700; margin: 0 0 12px; color: #fff; }
-.home-clinic-hero h1 span { display: block; font-size: .55em; font-weight: 500; color: #f1e6cc; margin-top: 8px; }
+.home-clinic-hero h1 span { display: block; font-size: .55em; font-weight: 500; color: #f3c877; margin-top: 8px; }
 .home-clinic-hero p { max-width: 640px; font-size: 17px; line-height: 1.7; margin: 0 0 22px; }
 .home-today {
   display: inline-block;
@@ -159,49 +159,49 @@
 .home-hero-actions .clinic-btn { flex: 0 0 auto; padding: 13px 22px; }
 .home-hero-actions .clinic-btn-map { background: transparent; color: #fff !important; border-color: #fff; }
 
-.home-clinics { padding: 48px 0 8px; background: var(--main-soft, #f5f6ef); }
+.home-clinics { padding: 48px 0 8px; background: var(--main-soft, #f1f0e2); }
 .home-clinics .clinic-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 @media (max-width: 860px) { .home-clinics .clinic-grid { grid-template-columns: 1fr; } }
-.home-section-title { text-align: center; color: var(--main-dark, #4f5137); font-size: clamp(24px, 3.4vw, 34px); font-weight: 700; margin: 0 0 6px; }
-.home-section-sub { text-align: center; color: #6b6b5a; margin: 0 auto 28px; max-width: 640px; }
+.home-section-title { text-align: center; color: var(--main-dark, #0b3b31); font-size: clamp(24px, 3.4vw, 34px); font-weight: 700; margin: 0 0 6px; }
+.home-section-sub { text-align: center; color: #47645a; margin: 0 auto 28px; max-width: 640px; }
 
 .home-why { padding: 48px 0; background: #fff; }
 .why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 @media (max-width: 900px) { .why-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .why-grid { grid-template-columns: 1fr; } }
-.why-item { background: var(--main-soft, #f5f6ef); border-radius: 16px; padding: 18px; }
+.why-item { background: var(--main-soft, #f1f0e2); border-radius: 16px; padding: 18px; }
 .why-item b { display: block; font-size: 26px; margin-bottom: 6px; }
-.why-item h3 { font-size: 17px; color: var(--main-dark, #4f5137); margin: 0 0 6px; font-weight: 700; }
-.why-item p { margin: 0; color: #4a4a3c; font-size: 15px; line-height: 1.6; }
+.why-item h3 { font-size: 17px; color: var(--main-dark, #0b3b31); margin: 0 0 6px; font-weight: 700; }
+.why-item p { margin: 0; color: #0b3b31; font-size: 15px; line-height: 1.6; }
 
-.home-doctors { padding: 48px 0; background: var(--main-soft, #f5f6ef); }
+.home-doctors { padding: 48px 0; background: var(--main-soft, #f1f0e2); }
 
 .home-orgs { padding: 40px 0 56px; background: #fff; }
 .org-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 @media (max-width: 700px) { .org-grid { grid-template-columns: 1fr; } }
 .org-card {
   display: block;
-  border: 1px solid var(--main-border, #dcdccf);
+  border: 1px solid var(--main-border, #c3cfba);
   border-radius: 16px;
   padding: 18px 20px;
   text-decoration: none !important;
   color: inherit !important;
   background: #fff;
 }
-.org-card:hover { border-color: #c7a86d; }
-.org-card h3 { font-size: 18px; color: var(--main-dark, #4f5137); margin: 0 0 4px; font-weight: 700; }
-.org-card p { margin: 0; color: #6b6b5a; font-size: 15px; }
-.org-card span { display: inline-block; margin-top: 8px; color: #8a6d2f; font-weight: 600; }
+.org-card:hover { border-color: #f7b563; }
+.org-card h3 { font-size: 18px; color: var(--main-dark, #0b3b31); margin: 0 0 4px; font-weight: 700; }
+.org-card p { margin: 0; color: #47645a; font-size: 15px; }
+.org-card span { display: inline-block; margin-top: 8px; color: #8a4b0c; font-weight: 600; }
 
 /* ऑनलाइन बुकिंग — सबसे प्रमुख बटन */
-.clinic-btn-book { background: #b8861b; color: #fff !important; flex-basis: 100%; }
+.clinic-btn-book { background: #f7b563; color: #fff !important; flex-basis: 100%; }
 /* ऑनलाइन कंसल्टेशन (वीडियो) — OPD बुकिंग से अलग रंग, ताकि भ्रम न हो (owner, 21 Dec 2026) */
-.clinic-btn-consult { background: #7A1F2B; color: #fff !important; flex-basis: 100%; white-space: normal; text-align: center; }
+.clinic-btn-consult { background: #0b3b31; color: #fff !important; flex-basis: 100%; white-space: normal; text-align: center; }
 .home-hero2 .home-hero-actions .clinic-btn-consult { flex: 1 1 100%; font-size: 17px; }
 .home-hero-actions .clinic-btn-book { flex-basis: auto; }
 
 /* ===== होम hero: ऊपर साफ़ photo, नीचे matter (फ़ोन) / अगल-बगल (कंप्यूटर) ===== */
-.home-hero2 { background: #2f3123; }
+.home-hero2 { background: #0a332b; }
 .home-hero2::before { display: none; }
 .home-hero2-photo { position: relative; }
 .home-hero2-photo img {
@@ -230,8 +230,8 @@
     margin: 0 auto;
     gap: 40px;
     padding: 48px 24px;
-    background: #2f3123;
-    box-shadow: 0 0 0 100vmax #2f3123;
+    background: #0a332b;
+    box-shadow: 0 0 0 100vmax #0a332b;
     clip-path: inset(0 -100vmax);
   }
   .home-hero2-photo { order: 2; }
@@ -242,14 +242,14 @@
 }
 
 /* हिंदी मुख्य, अंग्रेज़ी छोटी */
-.doctor-card .doctor-en { font-style: normal; font-size: 12.5px; color: #6b6b5a; font-weight: 400; }
-.doctor-card .doctor-celeb { color: #8a6d2f; font-weight: 600; }
+.doctor-card .doctor-en { font-style: normal; font-size: 12.5px; color: #47645a; font-weight: 400; }
+.doctor-card .doctor-celeb { color: #8a4b0c; font-weight: 600; }
 .clinic-card-namehi { font-size: 14px; }
-.home-hero2 .home-celeb { color: #f1e6cc; font-weight: 600; font-size: 16px; line-height: 1.55; }
+.home-hero2 .home-celeb { color: #f3c877; font-weight: 600; font-size: 16px; line-height: 1.55; }
 
 .org-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 900px) { .org-grid-3 { grid-template-columns: 1fr; } }
-.org-card .org-en { display: block; color: #6b6b5a; font-size: 13px; margin: 0 0 6px; }
+.org-card .org-en { display: block; color: #47645a; font-size: 13px; margin: 0 0 6px; }
 
 /* ===== डॉक्टर card: गोल photo + सुनहरा घेरा, बीच में text (Gurukul जैसा) ===== */
 .doctor-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
@@ -260,10 +260,10 @@
   align-items: center;
   text-align: center;
   background: #fff;
-  border: 1px solid #eadfc8;
+  border: 1px solid #c3cfba;
   border-radius: 26px;
   padding: 28px 20px 24px;
-  box-shadow: 0 8px 24px rgba(79, 81, 55, .06);
+  box-shadow: 0 8px 24px rgba(11, 59, 49, .06);
 }
 .doctor-card img,
 .doctor-grid .doctor-card img {
@@ -274,12 +274,12 @@
   object-fit: cover;
   object-position: center 20%;
   border: 5px solid #fff;
-  box-shadow: 0 0 0 4px #c9a24a, 0 10px 24px rgba(0, 0, 0, .12);
+  box-shadow: 0 0 0 4px #f7b563, 0 10px 24px rgba(0, 0, 0, .12);
   flex: none;
   margin: 4px auto 18px;
 }
 .doctor-card figcaption { padding: 0; align-items: center; gap: 4px; }
-.doctor-card strong { font-size: 21px; line-height: 1.35; color: #2a1d1a; }
+.doctor-card strong { font-size: 21px; line-height: 1.35; color: #0b3b31; }
 .doctor-card .doctor-en { font-size: 14px; }
 .doctor-card span { font-size: 15px; }
 .doctor-card small { font-size: 15px; line-height: 1.6; }

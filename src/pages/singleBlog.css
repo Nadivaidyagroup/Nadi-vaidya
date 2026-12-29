@@ -1,5 +1,5 @@
 .single-blog-page{
-  background:#f7f8f2;
+  background:#f1f0e2;
   overflow:hidden;
 }
 
@@ -15,7 +15,7 @@
 .single-blog-hero{
   position:relative;
   padding:140px 0 110px;
-  background:linear-gradient(135deg,#727450,#4f5137);
+  background:linear-gradient(135deg,#0b3b31,#0b3b31);
   overflow:hidden;
 }
 
@@ -104,7 +104,7 @@
 
 /* CONTENT TEXT */
 .single-content{
-  color:#333;
+  color:#0b3b31;
   font-size:19px;
   line-height:2;
   white-space:pre-wrap;
@@ -122,7 +122,7 @@
 .single-content h4{
   margin-top:45px;
   margin-bottom:20px;
-  color:#222;
+  color:#0b3b31;
   line-height:1.4;
 }
 
@@ -146,7 +146,7 @@
 
 /* LINKS */
 .single-content a{
-  color:#727450;
+  color:#0b3b31;
   font-weight:600;
   text-decoration:none;
 }
@@ -168,7 +168,7 @@
   justify-content:center;
   padding:16px 38px;
   border-radius:50px;
-  background:#727450;
+  background:#0b3b31;
   color:#fff;
   text-decoration:none;
   font-weight:700;
@@ -176,14 +176,14 @@
 }
 
 .back-btn:hover{
-  background:#4f5137;
+  background:#0b3b31;
   transform:translateY(-2px);
 }
 
 /* NOT FOUND */
 .blog-not-found{
   padding:140px 0;
-  background:#f7f8f2;
+  background:#f1f0e2;
 }
 
 .not-found-box{
@@ -200,11 +200,11 @@
 .not-found-box h2{
   font-size:42px;
   margin-bottom:20px;
-  color:#222;
+  color:#0b3b31;
 }
 
 .not-found-box p{
-  color:#666;
+  color:#47645a;
   margin-bottom:30px;
   line-height:1.8;
 }

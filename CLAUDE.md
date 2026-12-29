@@ -32,7 +32,8 @@ Handoff notes for Claude. Owner talks in Hindi/Hinglish; reply in simple Hindi.
 - Line under doctors/hero: "बॉलीवुड, शीर्ष व्यापारिक घरानों एवं राजपरिवारों के परामर्शदाता".
 
 ## Style rules
-- **Icons (owner, 20 Dec 2026): same as the Smart Health app, everywhere.** Use `<NvIcon n="…" size={…} />` (`src/components/NvIcon.jsx`, Tabler line icon in a cream disc with gold ring, maroon #7A1F2B / gold #C9A24A / cream #FAF6EE). Never emoji as an icon, never a leaf icon. Icon cards: white, thin gold border, maroon title (`src/components/nvIcon.css`).
+- **Old content pages look like the new home (owner, 29 Dec 2026):** palette deep green #0b3b31 / #0a332b, amber #f7b563, accent #8a4b0c, cream #f1f0e2, ivory #fbfaf3, line #c3cfba; Rozha One headings, Mukta text, 9px buttons. Overrides in `src/nv/legacy.css` (scoped to `<main class="nv-legacy">` in Layout); old colours were replaced in the page CSS files.
+- **Icons (owner, 20 Dec 2026): same as the Smart Health app, everywhere.** Use `<NvIcon n="…" size={…} />` (`src/components/NvIcon.jsx`, Tabler line icon in an ivory disc with amber ring, deep-green icon — recoloured 29 Dec 2026 to match the new design). Never emoji as an icon, never a leaf icon. Icon cards: white, thin sage border, deep-green title (`src/components/nvIcon.css`).
 - Hindi first and bold; English smaller, not bold.
 - Therapy name spelling: "विद्धकर्म" (correct Ayurvedic name).
 - Org cards (Pharmacy / Gurukul / Trust) only on About Us. No Gallery / Dosha Diet on home or menus.

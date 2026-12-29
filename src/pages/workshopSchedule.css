@@ -22,8 +22,8 @@
   background:
   linear-gradient(
     135deg,
-    #4f5137 0%,
-    #727450 100%
+    #0b3b31 0%,
+    #0b3b31 100%
   );
 }
 
@@ -126,7 +126,7 @@
 
   background:#ffffff;
 
-  color:#4f5137;
+  color:#0b3b31;
 
   font-weight:800;
 
@@ -139,7 +139,7 @@
 
   transform:translateY(-3px);
 
-  color:#4f5137;
+  color:#0b3b31;
 
   text-decoration:none;
 }
@@ -197,7 +197,7 @@
 
   background:#eef1e3;
 
-  color:#4f5137;
+  color:#0b3b31;
 
   font-size:13px;
   font-weight:800;
@@ -213,7 +213,7 @@
   font-size:48px;
   line-height:1.2;
 
-  color:#1f2418;
+  color:#0b3b31;
 
   font-weight:900;
 
@@ -299,7 +299,7 @@
   font-size:24px;
   line-height:1.4;
 
-  color:#1f2418;
+  color:#0b3b31;
 
   font-weight:800;
 
@@ -330,8 +330,8 @@
   background:
   linear-gradient(
     135deg,
-    #727450,
-    #4f5137
+    #0b3b31,
+    #0b3b31
   );
 
   color:#ffffff;
@@ -376,8 +376,8 @@
   background:
   linear-gradient(
     135deg,
-    #4f5137,
-    #727450
+    #0b3b31,
+    #0b3b31
   );
 }
 
@@ -446,7 +446,7 @@
 
   background:#ffffff;
 
-  color:#4f5137;
+  color:#0b3b31;
 
   font-size:16px;
   font-weight:800;
@@ -458,7 +458,7 @@
 
 .workshop-cta-btn:hover{
 
-  color:#4f5137;
+  color:#0b3b31;
 
   text-decoration:none;
 

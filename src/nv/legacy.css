@@ -1,0 +1,64 @@
+/* src/nv/legacy.css — About, Dosha Quiz, Blog, Contact, डाइट, Heal India को होम (नए डिज़ाइन) जैसा रूप (owner, 29 Dec 2026).
+   रंग पुरानी CSS फ़ाइलों में ही बदले गए हैं; यहाँ फ़ॉन्ट, बटन और कुछ हिस्सों का आकार। सब कुछ .nv-legacy (Layout का <main>) के अंदर। */
+.nv-legacy { background: #f1f0e2; color: #0b3b31; font-family: Mukta, sans-serif; font-size: 18px; line-height: 1.6; }
+.nv-legacy *:not(svg):not(svg *) { font-family: Mukta, sans-serif !important; }
+.nv-legacy :is(h1, h2, h3, .home-section-title, .ab-section-title) {
+  font-family: "Rozha One", serif !important; font-weight: 400 !important; letter-spacing: normal !important; line-height: 1.25;
+}
+.nv-legacy h1 > span, .nv-legacy h2 > span { font-family: Mukta, sans-serif !important; font-weight: 600 !important; }
+.nv-legacy :is(strong, b) { font-weight: 700; }
+.nv-legacy a:hover { text-decoration: underline; }
+
+/* बटन: होम जैसा — 9px कोने, मोटा अक्षर; मुख्य = गहरा हरा, बुकिंग = सुनहरा-नारंगी, वीडियो = सफ़ेद */
+.nv-legacy :is(button, [class*="btn"], [class*="-cta"], .clinic-btn) { border-radius: 9px !important; font-weight: 700 !important; box-shadow: none !important; }
+.nv-legacy .clinic-btn-book { background: #f7b563 !important; color: #0a332b !important; }
+.nv-legacy .clinic-btn-consult { background: #fbfaf3 !important; color: #0b3b31 !important; border: 1.5px solid #0b3b31 !important; }
+.nv-legacy .clinic-btn-call { background: #0b3b31 !important; color: #fbfaf3 !important; }
+.nv-legacy .clinic-btn-map { background: transparent !important; color: #0b3b31 !important; border: 1.5px solid #0b3b31 !important; }
+.nv-legacy .clinic-btn-wa { background: #146c3c !important; color: #fff !important; }
+.nv-legacy :is(.clinic-hero, .ab-hero, .home-hero2, .home-clinic-hero) .clinic-btn-consult { background: #fbfaf3 !important; border-color: #fbfaf3 !important; }
+.nv-legacy :is(.clinic-hero, .ab-hero, .home-hero2, .home-clinic-hero) .clinic-btn-map { color: #fbfaf3 !important; border-color: #fbfaf3 !important; }
+
+/* गहरे hero — होम के गहरे हिस्सों जैसा सपाट हरा */
+.nv-legacy :is(.clinic-hero, .ab-hero, .home-hero2, .home-clinic-hero) { background: #0a332b !important; color: #f4f3e6; }
+.nv-legacy :is(.clinic-hero, .ab-hero, .home-hero2, .home-clinic-hero) :is(h1, h2) { color: #fbfaf3 !important; }
+
+/* कार्ड: सफ़ेद, बड़े कोने, हल्की परछाईं (होम के क्लीनिक कार्ड जैसे) */
+.nv-legacy :is(.clinic-card, .org-card, .doctor-card, .why-item, .info-item, .heal-card, .blog-card, .ab-stat, [class*="-card"]) {
+  border-radius: 18px !important; border-color: #c3cfba !important;
+}
+.nv-legacy :is(.clinic-card, .org-card, .blog-card) { box-shadow: 0 18px 40px rgba(11, 59, 49, .10) !important; }
+
+/* आइकन: वही गोल emblem, नए रंगों में */
+.nv-legacy span.nv-ic.nv-ic.nv-ic { background: #fbfaf3; border-color: #f7b563; color: #0b3b31; }
+
+/* फ़ॉर्म */
+.nv-legacy :is(input, select, textarea) { border-radius: 10px !important; border-color: #6f8a7c !important; color: #0b3b31; }
+.nv-legacy :is(input, select, textarea):focus-visible { outline: 3px solid #d99a3c; outline-offset: 2px; }
+
+/* डाइट पेज (वात/पित्त/कफ): hero सपाट गहरा हरा, कार्ड-हेडर नए रंगों में (अनुकूल = हरा, कम = सुनहरा, न लें = लाल ही) */
+.nv-legacy :is(.vata-hero, .kapha-hero, .dosha-hero, .contact-hero, .heal-hero) { background: #0a332b !important; color: #f4f3e6 !important; }
+.nv-legacy :is(.vata-hero, .kapha-hero, .dosha-hero, .contact-hero, .heal-hero)::before,
+.nv-legacy :is(.vata-hero, .kapha-hero, .dosha-hero, .contact-hero, .heal-hero)::after { display: none !important; }
+.nv-legacy :is(.vata-hero, .kapha-hero, .dosha-hero, .contact-hero, .heal-hero) :is(h1, p) { color: #fbfaf3 !important; }
+.nv-legacy :is(.vata-badge, .kapha-badge, .heal-tag, .hero-tag, .hero-badge) { background: rgba(247, 181, 99, .16) !important; color: #f3c877 !important; border: 0 !important; }
+.nv-legacy .heal-hero h1 span { background: none !important; -webkit-text-fill-color: #f7b563 !important; color: #f7b563 !important; }
+.nv-legacy .favor .card-head { background: #0b3b31 !important; color: #fbfaf3 !important; }
+.nv-legacy .minor .card-head { background: #f7b563 !important; color: #0a332b !important; }
+.nv-legacy .minor .card-head h3 { color: #0a332b !important; }
+.nv-legacy .avoid .card-head { background: #8c3d34 !important; color: #fff !important; }
+.nv-legacy .diet-card { background: #fff !important; }
+.nv-legacy .diet-card li { color: #0b3b31 !important; border-color: #e2e3cf !important; }
+.nv-legacy :is(.point, .tip-item) { background: #fff !important; border: 1.5px solid #c3cfba !important; color: #0b3b31 !important; border-radius: 14px !important; }
+.nv-legacy .tips-box { background: #fbfaf3 !important; }
+.nv-legacy :is(.section-title span, .heal-section-title span) { color: #8a4b0c !important; background: rgba(247, 181, 99, .18) !important; }
+
+/* Heal India: नारंगी की जगह होम वाला सुनहरा-नारंगी और गहरा हरा */
+.nv-legacy .heal-btn-primary, .nv-legacy .heal-cta-btn { background: #f7b563 !important; color: #0a332b !important; border: 0 !important; }
+.nv-legacy .heal-btn-outline { background: transparent !important; color: #fbfaf3 !important; border: 1.5px solid #fbfaf3 !important; }
+.nv-legacy .heal-cta-box { background: #0b3b31 !important; color: #fbfaf3 !important; }
+.nv-legacy .heal-cta-box :is(h2, p) { color: #fbfaf3 !important; }
+.nv-legacy .heal-card::before { display: none !important; }
+.nv-legacy .heal-card ul li::before { color: #8a4b0c !important; }
+.nv-legacy :is(.heal-page, .heal-about, .heal-objectives, .vata-foods, .vata-intro, .vata-tips, .kapha-tips) { background: #f1f0e2 !important; }
+.nv-legacy .heal-section-title h2, .nv-legacy .intro-left h2, .nv-legacy .section-title h2 { color: #0b3b31 !important; }

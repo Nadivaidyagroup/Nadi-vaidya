@@ -1,12 +1,12 @@
 .dosha-page{
-  background:#f8f9f3;
+  background:#f1f0e2;
 }
 
 /* HERO */
 .dosha-hero{
   padding:120px 0;
   text-align:center;
-  background:linear-gradient(135deg,#727450,#4f5137);
+  background:linear-gradient(135deg,#0b3b31,#0b3b31);
   color:#fff;
 }
 
@@ -76,7 +76,7 @@
 
 .dosha-card h2{
   margin:20px 0 10px;
-  color:#727450;
+  color:#0b3b31;
 }
 
 /* QUIZ */
@@ -91,7 +91,7 @@
 
 .quiz-heading h2{
   font-size:42px;
-  color:#727450;
+  color:#0b3b31;
 }
 
 .quiz-card{
@@ -108,7 +108,7 @@
 
 .quiz-card label{
   display:block;
-  background:#f5f5f5;
+  background:#f1f0e2;
   padding:15px;
   border-radius:12px;
   margin-bottom:12px;
@@ -129,7 +129,7 @@
   padding:16px 40px;
   border:none;
   border-radius:50px;
-  background:#727450;
+  background:#0b3b31;
   color:#fff;
   font-size:18px;
   cursor:pointer;
@@ -152,7 +152,7 @@
 .result-form-box h2{
   text-align:center;
   margin-bottom:10px;
-  color:#727450;
+  color:#0b3b31;
 }
 
 .result-form-box p{
@@ -174,7 +174,7 @@
   padding:16px;
   border:none;
   border-radius:14px;
-  background:#727450;
+  background:#0b3b31;
   color:#fff;
   font-size:18px;
   cursor:pointer;
@@ -212,11 +212,11 @@
 
 /* COLORS */
 .result-box.vata h2{
-  color:#795548;
+  color:#47645a;
 }
 
 .result-box.pitta h2{
-  color:#e65100;
+  color:#8a4b0c;
 }
 
 .result-box.kapha h2{
@@ -310,11 +310,11 @@
 }
 
 .modern-result-section.vata h2{
-  color:#795548;
+  color:#47645a;
 }
 
 .modern-result-section.pitta h2{
-  color:#e65100;
+  color:#8a4b0c;
 }
 
 .modern-result-section.kapha h2{
@@ -324,7 +324,7 @@
 .result-short{
   font-size:18px;
   line-height:1.8;
-  color:#555;
+  color:#47645a;
   margin-bottom:30px;
 }
 
@@ -336,7 +336,7 @@
 }
 
 .mini-card{
-  background:#f8f8f8;
+  background:#f1f0e2;
   padding:20px;
   border-radius:20px;
   text-align:center;
@@ -374,12 +374,12 @@
 .result-content-box h3{
   font-size:30px;
   margin-bottom:20px;
-  color:#222;
+  color:#0b3b31;
 }
 
 .result-content-box p{
   line-height:1.9;
-  color:#555;
+  color:#47645a;
 }
 
 .result-content-box ul{
@@ -389,7 +389,7 @@
 .result-content-box li{
   margin-bottom:15px;
   line-height:1.7;
-  color:#555;
+  color:#47645a;
 }
 
 /* DIET */
@@ -400,7 +400,7 @@
 }
 
 .diet-card{
-  background:#f8f8f8;
+  background:#f1f0e2;
   padding:25px;
   border-radius:20px;
 }
@@ -412,7 +412,7 @@
 
 /* LIFESTYLE */
 .lifestyle-box{
-  background:#f5f5f5;
+  background:#f1f0e2;
   padding:30px;
   border-radius:25px;
 }

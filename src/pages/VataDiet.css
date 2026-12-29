@@ -8,7 +8,7 @@
 
 body{
   font-family:'Inter',sans-serif;
-  background:#f8f3ec;
+  background:#fbfaf3;
   color:#2c2c2c;
 }
 
@@ -27,7 +27,7 @@ body{
   background:
   radial-gradient(circle at top left,#f2dcc3 0%,transparent 30%),
   radial-gradient(circle at bottom right,#ead2b6 0%,transparent 30%),
-  #f8f3ec;
+  #fbfaf3;
 }
 
 .vata-badge{
@@ -45,7 +45,7 @@ body{
   font-size:78px;
   line-height:1;
   margin-bottom:28px;
-  color:#4b2d18;
+  color:#0b3b31;
   font-family:'Cormorant Garamond',serif;
 }
 
@@ -76,7 +76,7 @@ body{
 .intro-left h2{
   font-size:48px;
   margin-bottom:20px;
-  color:#4b2d18;
+  color:#0b3b31;
   font-family:'Cormorant Garamond',serif;
 }
 
@@ -130,7 +130,7 @@ body{
 
 .section-title h2{
   font-size:46px;
-  color:#4b2d18;
+  color:#0b3b31;
   font-family:'Cormorant Garamond',serif;
 }
 

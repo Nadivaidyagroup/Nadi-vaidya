@@ -18,8 +18,8 @@
   background:
     linear-gradient(
       135deg,
-      #727450,
-      #4f5137
+      #0b3b31,
+      #0b3b31
     );
   text-align:center;
   overflow:hidden;
@@ -120,12 +120,12 @@
 /* RESULT */
 .result-count{
   margin-bottom:30px;
-  color:#666;
+  color:#47645a;
   font-size:16px;
 }
 
 .result-count strong{
-  color:#727450;
+  color:#0b3b31;
 }
 
 /* GRID */
@@ -187,7 +187,7 @@
   padding:8px 16px;
   border-radius:40px;
   background:#eef1e4;
-  color:#727450;
+  color:#0b3b31;
   font-size:13px;
   font-weight:700;
   margin-bottom:18px;
@@ -200,14 +200,14 @@
 }
 
 .blog-content h2 a{
-  color:#222;
+  color:#0b3b31;
   text-decoration:none;
   font-size:28px;
   transition:0.3s;
 }
 
 .blog-content h2 a:hover{
-  color:#727450;
+  color:#0b3b31;
 }
 
 /* META */
@@ -222,7 +222,7 @@
 
 /* TEXT */
 .blog-content p{
-  color:#555;
+  color:#47645a;
   line-height:1.9;
   margin-bottom:30px;
   flex:1;
@@ -238,7 +238,7 @@
   padding:14px 30px;
   border-radius:50px;
 
-  background:#727450;
+  background:#0b3b31;
   color:#fff;
 
   text-decoration:none;
@@ -248,7 +248,7 @@
 }
 
 .read-btn:hover{
-  background:#4f5137;
+  background:#0b3b31;
   transform:
     translateY(-2px);
 }
@@ -289,12 +289,12 @@
 }
 
 .pagination button:hover{
-  background:#727450;
+  background:#0b3b31;
   color:#fff;
 }
 
 .pagination button.active{
-  background:#727450;
+  background:#0b3b31;
   color:#fff;
 }
 

@@ -1,12 +1,12 @@
 :root {
 
-  --main-color: #727450;
-  --main-dark: #4f5137;
-  --main-soft: #f5f6ef;
-  --main-border: #dcdccf;
-  --text-dark: #1f2418;
+  --main-color: #0b3b31;
+  --main-dark: #0b3b31;
+  --main-soft: #f1f0e2;
+  --main-border: #c3cfba;
+  --text-dark: #0b3b31;
 
-  --gold: #c7a86d;
+  --gold: #f7b563;
   --white: #ffffff;
 }
 body{
@@ -15,14 +15,14 @@ body{
 
 /* REMOVE BLUE LINK STYLE */
 .blog-content h2 a{
-  color:#222;
+  color:#0b3b31;
   text-decoration:none;
   transition:0.3s;
 }
 
 /* HOVER EFFECT */
 .blog-content h2 a:hover{
-  color:#727450 !important;
+  color:#0b3b31 !important;
   text-decoration:none;
 }
 

@@ -44,10 +44,10 @@ TOP
   border-radius: 999px;
 
   background:
-    rgba(114,116,80,0.10);
+    rgba(11, 59, 49,0.10);
 
   color:
-    #727450;
+    #0b3b31;
 
   font-size: 13px;
 
@@ -62,7 +62,7 @@ TOP
   margin-bottom: 18px;
 
   color:
-    #1f2937;
+    #0b3b31;
 
   font-size: 58px;
 
@@ -79,7 +79,7 @@ TOP
   line-height: 1.8;
 
   color:
-    #6b7280;
+    #47645a;
 
 }
 
@@ -121,7 +121,7 @@ DESKTOP SLIDER
     #ffffff;
 
   border:
-    1px solid rgba(114,116,80,0.10);
+    1px solid rgba(11, 59, 49,0.10);
 
   transition: 0.4s ease;
 
@@ -189,7 +189,7 @@ DESKTOP SLIDER
   margin: 0 0 8px;
 
   color:
-    #1f2937;
+    #0b3b31;
 
   font-size: 24px;
 
@@ -202,7 +202,7 @@ DESKTOP SLIDER
   margin: 0;
 
   color:
-    #727450;
+    #0b3b31;
 
   font-size: 15px;
 

@@ -22,8 +22,8 @@
   background:
   linear-gradient(
     135deg,
-    #4f5137 0%,
-    #727450 100%
+    #0b3b31 0%,
+    #0b3b31 100%
   );
 }
 
@@ -143,7 +143,7 @@
 
   background:#eef1e3;
 
-  color:#4f5137;
+  color:#0b3b31;
 
   font-size:13px;
   font-weight:800;
@@ -159,7 +159,7 @@
   font-size:52px;
   line-height:1.2;
 
-  color:#1f2418;
+  color:#0b3b31;
 
   font-weight:900;
 
@@ -205,7 +205,7 @@
 
   margin-bottom:12px;
 
-  color:#1f2418;
+  color:#0b3b31;
 
   font-size:15px;
   font-weight:700;
@@ -229,7 +229,7 @@
 
   padding:18px 20px;
 
-  color:#1f2418;
+  color:#0b3b31;
 
   font-size:15px;
 
@@ -242,10 +242,10 @@
 
   background:#ffffff;
 
-  border-color:#727450;
+  border-color:#0b3b31;
 
   box-shadow:
-  0 0 0 4px rgba(114,116,80,0.08);
+  0 0 0 4px rgba(11, 59, 49,0.08);
 }
 
 .npf-field textarea{
@@ -274,8 +274,8 @@
   background:
   linear-gradient(
     135deg,
-    #727450,
-    #4f5137
+    #0b3b31,
+    #0b3b31
   );
 
   color:#ffffff;
@@ -284,7 +284,7 @@
   font-weight:800;
 
   box-shadow:
-  0 14px 30px rgba(79,81,55,0.18);
+  0 14px 30px rgba(11, 59, 49,0.18);
 
   transition:0.3s;
 }
@@ -295,7 +295,7 @@
   translateY(-3px);
 
   box-shadow:
-  0 20px 40px rgba(79,81,55,0.24);
+  0 20px 40px rgba(11, 59, 49,0.24);
 }
 
 /* ========================================

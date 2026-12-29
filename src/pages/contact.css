@@ -7,7 +7,7 @@ PAGE
 .contact-page {
 
   background:
-    #f7f8f2;
+    #f1f0e2;
 
   overflow: hidden;
 
@@ -45,8 +45,8 @@ HERO
   background:
     linear-gradient(
       135deg,
-      #727450,
-      #4f5137
+      #0b3b31,
+      #0b3b31
     );
 
   text-align: center;
@@ -218,7 +218,7 @@ LEFT CARD
 
   font-weight: 700;
 
-  color: #727450;
+  color: #0b3b31;
 
   text-transform: uppercase;
 
@@ -246,7 +246,7 @@ LEFT CARD
 
   line-height: 1.8;
 
-  color: #666;
+  color: #47645a;
 
   margin-bottom: 35px;
 
@@ -279,7 +279,7 @@ INFO LIST
   border-radius: 22px;
 
   background:
-    #f8f9f3;
+    #f1f0e2;
 
   transition: 0.3s;
 
@@ -314,8 +314,8 @@ INFO LIST
   background:
     linear-gradient(
       135deg,
-      #727450,
-      #4f5137
+      #0b3b31,
+      #0b3b31
     );
 
   color: white;
@@ -330,13 +330,13 @@ INFO LIST
 
   margin-bottom: 10px;
 
-  color: #222;
+  color: #0b3b31;
 
 }
 
 .info-item p {
 
-  color: #666;
+  color: #47645a;
 
   line-height: 1.7;
 
@@ -348,7 +348,7 @@ INFO LIST
 
   text-decoration: none;
 
-  color: #666;
+  color: #47645a;
 
   margin-bottom: 8px;
 
@@ -358,7 +358,7 @@ INFO LIST
 
 .info-item a:hover {
 
-  color: #727450;
+  color: #0b3b31;
 
 }
 
@@ -381,7 +381,7 @@ FORM CARD
 
 .form-heading span {
 
-  color: #727450;
+  color: #0b3b31;
 
   font-weight: 700;
 
@@ -407,7 +407,7 @@ FORM CARD
 
 .form-heading p {
 
-  color: #666;
+  color: #47645a;
 
   line-height: 1.8;
 
@@ -443,7 +443,7 @@ FORM
 
   font-weight: 600;
 
-  color: #333;
+  color: #0b3b31;
 
   margin-bottom: 10px;
 
@@ -484,12 +484,12 @@ FORM
 .form-group input:focus,
 .form-group textarea:focus {
 
-  border-color: #727450;
+  border-color: #0b3b31;
 
   background: #fff;
 
   box-shadow:
-    0 0 0 4px rgba(114,116,80,0.10);
+    0 0 0 4px rgba(11, 59, 49,0.10);
 
 }
 
@@ -504,8 +504,8 @@ BUTTON
   background:
     linear-gradient(
       135deg,
-      #727450,
-      #4f5137
+      #0b3b31,
+      #0b3b31
     );
 
   color: white;
@@ -530,7 +530,7 @@ BUTTON
     translateY(-3px);
 
   box-shadow:
-    0 15px 30px rgba(79,81,55,0.25);
+    0 15px 30px rgba(11, 59, 49,0.25);
 
 }
 

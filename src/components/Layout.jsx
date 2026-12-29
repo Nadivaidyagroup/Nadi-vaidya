@@ -1,6 +1,7 @@
 import { Outlet, useLocation } from "react-router-dom";
 import { TopBar, SiteFooter } from "../nv/parts.jsx";
 import FloatingContactButtons from "./FloatingContactButtons.jsx";
+import "../nv/legacy.css";
 
 // नए डिज़ाइन (29 Dec 2026): ये चार पेज अपना header/footer ख़ुद दिखाते हैं (src/nv/pages)।
 const OWN_LAYOUT = new Set(["/", "/karnal-clinic", "/vrindavan-clinic", "/appointment"]);
@@ -13,7 +14,7 @@ export default function Layout() {
   return (
     <>
       <TopBar />
-      <main>
+      <main className="nv-legacy">
         <Outlet />
       </main>
       <SiteFooter />

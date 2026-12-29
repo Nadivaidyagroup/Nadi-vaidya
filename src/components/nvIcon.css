@@ -1,9 +1,9 @@
-/* ऐप वाला आइकन और card फ़ॉर्मेट: मरून #7A1F2B / सुनहरा #C9A24A / क्रीम #FAF6EE */
+/* ऐप वाला आइकन और card फ़ॉर्मेट: मरून #0b3b31 / सुनहरा #f7b563 / क्रीम #fbfaf3 */
 :root {
-  --nv-maroon: #7a1f2b;
-  --nv-gold: #c9a24a;
-  --nv-line: #d8be7e;
-  --nv-cream: #faf6ee;
+  --nv-maroon: #0b3b31;
+  --nv-gold: #f7b563;
+  --nv-line: #c3cfba;
+  --nv-cream: #fbfaf3;
 }
 
 span.nv-ic.nv-ic.nv-ic {

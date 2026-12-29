@@ -1,12 +1,12 @@
 .fw-page {
-  background: #f8f9f3;
+  background: #f1f0e2;
   font-family: "Segoe UI", sans-serif;
 }
 
 /* HERO */
 .fw-hero {
   padding: 120px 0;
-  background: linear-gradient(135deg,#727450,#4f5137);
+  background: linear-gradient(135deg,#0b3b31,#0b3b31);
   color: #fff;
 }
 
@@ -68,8 +68,8 @@
 }
 
 .fw-btn.outline {
-  border: 2px solid #727450;
-  color: #727450;
+  border: 2px solid #0b3b31;
+  color: #0b3b31;
 }
 
 .fw-btn.large {
@@ -85,7 +85,7 @@
 
 .fw-content h2 {
   font-size: 36px;
-  color: #727450;
+  color: #0b3b31;
 }
 
 .fw-content p {
@@ -98,7 +98,7 @@
 .highlight-box {
   margin-top: 20px;
   padding: 18px;
-  background: #727450;
+  background: #0b3b31;
   color: #fff;
   border-radius: 12px;
 }
@@ -177,7 +177,7 @@
 /* CONTENT */
 .fw-card-content h3 {
   font-size: 28px;
-  color: #727450;
+  color: #0b3b31;
 }
 
 .fw-price {
