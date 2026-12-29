@@ -5,13 +5,14 @@ import axios from "axios";
 import { TbCalendarEvent, TbVideo } from "react-icons/tb";
 import { useLang } from "../lang.js";
 import { ist, todayPlace } from "../time.js";
+import HeartPulse from "../HeartPulse.jsx";
 import { NvRoot, SiteHeader, SiteFooter, VaidyaCards, PulseLine, useParallax, NV_CLINICS, bookUrl, rememberPlace } from "../parts.jsx";
 import { VIDEOS } from "../../data/videos.js";
 import { BlogGrid } from "../../components/BlogCards.jsx";
 
 const HI = {
 other: 'English', n1: 'नाड़ी विज्ञान', n2: 'हमारे वैद्य', n3: 'थेरेपी', n4: 'क्लीनिक', book: 'समय लीजिए',
-h1: 'जीवन की\nधारा,\nनाड़ी में.', sub: 'तीन उँगलियों से प्रकृति, दोष और अग्नि को समझने की पारंपरिक विद्या। करनाल, वृंदावन और ऑनलाइन।',
+h1: 'जीवन की धारा, नाड़ी में.', sub: 'तीन उँगलियों से प्रकृति, दोष और अग्नि को समझने की पारंपरिक विद्या। करनाल, वृंदावन और ऑनलाइन।',
 cta1: 'OPD अपॉइंटमेंट', cta2: 'वीडियो परामर्श · ₹500',
 d1: 'नाड़ी में तीन शक्तियाँ बोलती हैं', d2: 'वैद्य की हर उँगली एक दोष को पढ़ती है। शास्त्रों में हर दोष की चाल एक जीव जैसी बताई गई है।',
 v: 'वात', v1: 'तर्जनी · सर्प जैसी चाल', v2: 'गति, श्वास और तंत्रिका से जुड़ा दोष। नाड़ी टेढ़ी-मेढ़ी और चंचल।',
@@ -28,7 +29,7 @@ foot: 'घर-घर नाड़ी, घर-घर आयुर्वेद'
 };
 const EN = {
 other: 'हिन्दी', n1: 'Pulse science', n2: 'Our Vaidyas', n3: 'Therapies', n4: 'Clinics', book: 'Book a visit',
-h1: 'Life runs\nthrough\nthe pulse.', sub: 'The traditional art of reading constitution, doshas and digestive fire with three fingers. In Karnal, Vrindavan and online.',
+h1: 'Life runs through the pulse.', sub: 'The traditional art of reading constitution, doshas and digestive fire with three fingers. In Karnal, Vrindavan and online.',
 cta1: 'Book an OPD visit', cta2: 'Video consult · ₹500',
 d1: 'Three forces speak in the pulse', d2: 'Each of the Vaidya’s fingers reads one dosha. The classical texts compare each one to the way an animal moves.',
 v: 'Vata', v1: 'Index finger · moves like a snake', v2: 'The dosha of movement, breath and nerves. Its pulse is winding and restless.',
@@ -81,8 +82,9 @@ export default function NvHome() {
 
 <div style={{ position: "relative", width: "100%", maxWidth: "1280px", margin: "0 auto", padding: "20px 24px 56px", boxSizing: "border-box", display: "flex", flexDirection: "column" }}>
 <SiteHeader home />
-<div className="nv-ht" style={{ margin: "auto 0", padding: "64px 0 48px", maxWidth: "560px" }}>
-<h1 style={{ margin: "0", fontFamily: "'Rozha One', serif", fontWeight: "400", fontSize: "clamp(56px, 7.4vw, 104px)", lineHeight: "1.1", whiteSpace: "pre-line" }}>{t.h1}</h1>
+<div className="nv-ht" style={{ margin: "auto 0", padding: "64px 0 48px", maxWidth: "620px" }}>
+<h1 style={{ margin: "0", fontFamily: "'Rozha One', serif", fontWeight: "400", fontSize: "clamp(26px, 7.4vw, 58px)", lineHeight: "1.15", whiteSpace: "nowrap" }}>{t.h1}</h1>
+<HeartPulse labels={[L("वात", "Vata"), L("पित्त", "Pitta"), L("कफ", "Kapha")]} title={L("हृदय से उठी धारा नाड़ी में वात, पित्त और कफ बनकर बहती है", "The stream from the heart flows through the pulse as Vata, Pitta and Kapha")} />
 <p style={{ margin: "26px 0 0", fontSize: "22px", lineHeight: "1.55", maxWidth: "460px" }}>{t.sub}</p>
 <div className="nv-btnrow" style={{ marginTop: "34px" }}>
 <Link to="/appointment" className="nv-btn3d nv-btn3d--amber"><TbCalendarEvent aria-hidden="true" className="nv-btn3d-ic" />{t.cta1}</Link>

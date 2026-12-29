@@ -155,13 +155,32 @@
   }
   .nv-hero--full > div:last-child {
     display: grid !important; grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: minmax(calc(100svh - 48px), auto) auto auto;
+    grid-template-rows: minmax(calc(100svh - 48px), auto) auto auto auto;
   }
   .nv-hero--full .nv-head { grid-area: 1 / 1; align-self: start; position: relative; z-index: 1; }
   .nv-hero--full .nv-ht { display: contents; }
   .nv-hero--full .nv-ht > h1 { grid-area: 1 / 1; align-self: end; position: relative; }
-  .nv-hero--full .nv-ht > p { grid-row: 2; margin-top: 22px !important; position: relative; }
-  .nv-hero--full .nv-ht > .nv-btnrow { grid-row: 3; position: relative; }
+  .nv-hero--full .nv-ht > .nvh { grid-row: 2; position: relative; margin-top: 18px; }
+  .nv-hero--full .nv-ht > p { grid-row: 3; margin-top: 22px !important; position: relative; }
+  .nv-hero--full .nv-ht > .nv-btnrow { grid-row: 4; position: relative; }
   .nv-hero--full .nv-ht > h1 { text-shadow: 0 0 16px rgba(203,211,185,1), 0 0 6px rgba(203,211,185,1), 0 0 2px rgba(203,211,185,1); }
   .nv-hero--full .nv-navtxt > a, .nv-hero--full .nv-navtxt > button { text-shadow: 0 0 10px rgba(203,211,185,1), 0 0 3px rgba(203,211,185,1) !important; }
 }
+
+/* Heart → pulse → vata/pitta/kapha picture under the home headline (HeartPulse.jsx) */
+.nvh { max-width: 560px; margin: 26px 0 0; padding: 10px 8px 6px; border-radius: 20px; background: radial-gradient(120% 90% at 40% 45%, #124a3d 0%, #0a332b 55%, #072620 100%); border: 1px solid rgba(247,181,99,.32); box-shadow: 0 18px 40px -18px rgba(10,51,43,.75), inset 0 1px 0 rgba(255,255,255,.06); }
+.nvh svg { display: block; width: 100%; height: auto; overflow: visible; }
+.nvh-lab { font-family: 'Mukta', sans-serif; font-weight: 700; font-size: 17px; }
+.nvh-dim { opacity: .55; }
+.nvh-run { stroke-dasharray: 12 88; stroke-dashoffset: 0; animation: nvh-run 2.2s linear infinite; }
+.nvh-run2 { stroke-width: 2.4; stroke-dasharray: 30 70; animation-delay: 1.35s; opacity: 0; }
+@keyframes nvh-run { 0% { stroke-dashoffset: 12; opacity: 1; } 60% { stroke-dashoffset: -100; opacity: 1; } 61%, 100% { stroke-dashoffset: -100; opacity: 0; } }
+.nvh-flow { animation: nvh-flow linear infinite; }
+@keyframes nvh-flow { to { transform: translateX(var(--p)); } }
+.nvh-beat { transform-box: fill-box; transform-origin: 50% 55%; animation: nvh-beat 1.1s ease-in-out infinite; }
+@keyframes nvh-beat { 0%, 100% { transform: scale(1); } 12% { transform: scale(1.07); } 24% { transform: scale(.99); } 36% { transform: scale(1.04); } 50% { transform: scale(1); } }
+.nvh-tree { animation: nvh-breathe 2.2s ease-in-out infinite; }
+@keyframes nvh-breathe { 0%, 100% { opacity: .78; } 50% { opacity: 1; } }
+.nvh-node { animation: nvh-node 2.2s ease-in-out infinite; }
+@keyframes nvh-node { 0%, 55% { opacity: .5; } 70% { opacity: 1; } 100% { opacity: .5; } }
+@media (prefers-reduced-motion: reduce) { .nvh-run, .nvh-flow, .nvh-beat, .nvh-tree, .nvh-node { animation: none; } .nvh-run { opacity: 0; } }
