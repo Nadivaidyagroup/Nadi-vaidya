@@ -176,11 +176,14 @@
 .nvh-run2 { stroke-width: 2.4; stroke-dasharray: 30 70; animation-delay: 1.35s; opacity: 0; }
 @keyframes nvh-run { 0% { stroke-dashoffset: 12; opacity: 1; } 60% { stroke-dashoffset: -100; opacity: 1; } 61%, 100% { stroke-dashoffset: -100; opacity: 0; } }
 .nvh-flow { animation: nvh-flow linear infinite; }
-@keyframes nvh-flow { to { transform: translateX(var(--p)); } }
+@keyframes nvh-flow { from { transform: translateX(var(--p)); } to { transform: translateX(0); } }
 .nvh-beat { transform-box: fill-box; transform-origin: 50% 55%; animation: nvh-beat 1.1s ease-in-out infinite; }
 @keyframes nvh-beat { 0%, 100% { transform: scale(1); } 12% { transform: scale(1.07); } 24% { transform: scale(.99); } 36% { transform: scale(1.04); } 50% { transform: scale(1); } }
+.nvh-body { fill: url(#nvh-fill); }
+.nvh-vein { stroke-dasharray: 3 97; stroke-dashoffset: 0; opacity: 0; animation: nvh-vein 2.7s linear infinite; }
+@keyframes nvh-vein { 0% { stroke-dashoffset: 0; opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { stroke-dashoffset: -97; opacity: 0; } }
 .nvh-tree { animation: nvh-breathe 2.2s ease-in-out infinite; }
 @keyframes nvh-breathe { 0%, 100% { opacity: .78; } 50% { opacity: 1; } }
 .nvh-node { animation: nvh-node 2.2s ease-in-out infinite; }
 @keyframes nvh-node { 0%, 55% { opacity: .5; } 70% { opacity: 1; } 100% { opacity: .5; } }
-@media (prefers-reduced-motion: reduce) { .nvh-run, .nvh-flow, .nvh-beat, .nvh-tree, .nvh-node { animation: none; } .nvh-run { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .nvh-run, .nvh-flow, .nvh-beat, .nvh-tree, .nvh-node, .nvh-vein { animation: none; } .nvh-run, .nvh-vein { opacity: 0; } }
