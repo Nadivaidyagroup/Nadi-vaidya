@@ -6,7 +6,7 @@
 export default function HeartPulse({ labels = ["वात", "पित्त", "कफ"], title }) {
   return (
 <figure className="nvh">
-<svg viewBox="0 0 480 260" role="img" aria-label={title}>
+<svg viewBox="10 22 470 216" role="img" aria-label={title}>
 <defs>
 <filter id="nvh-glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.4" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
 <clipPath id="nvh-clip" clipPathUnits="userSpaceOnUse"><rect x="336" y="-30" width="84" height="60" /></clipPath>

@@ -155,15 +155,17 @@
   }
   .nv-hero--full > div:last-child {
     display: grid !important; grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: minmax(calc(100svh - 48px), auto) auto auto auto;
+    grid-template-rows: minmax(calc(100svh - 48px), auto) auto;
   }
   .nv-hero--full .nv-head { grid-area: 1 / 1; align-self: start; position: relative; z-index: 1; }
   .nv-hero--full .nv-ht { display: contents; }
-  .nv-hero--full .nv-ht > h1 { grid-area: 1 / 1; align-self: end; position: relative; }
-  .nv-hero--full .nv-ht > .nvh { grid-row: 2; position: relative; margin-top: 18px; }
-  .nv-hero--full .nv-ht > p { grid-row: 3; margin-top: 22px !important; position: relative; }
-  .nv-hero--full .nv-ht > .nv-btnrow { grid-row: 4; position: relative; }
-  .nv-hero--full .nv-ht > h1 { text-shadow: 0 0 16px rgba(203,211,185,1), 0 0 6px rgba(203,211,185,1), 0 0 2px rgba(203,211,185,1); }
+  .nv-hero--full .nv-hstack { grid-area: 1 / 1; align-self: end; display: flex; flex-direction: column; position: relative; }
+  .nv-hero--full .nv-hstack > .nvh { order: 0; margin-top: 12px; padding: 4px 4px 2px; border-radius: 16px; }
+  .nv-hero--full .nv-hstack > .nv-btnrow { order: 0; margin-top: 14px !important; grid-template-columns: 1fr 1fr; gap: 10px; max-width: none; }
+  .nv-hero--full .nv-hstack .nv-btn3d { min-height: 46px; padding: 0 8px; gap: 6px; border-radius: 12px; font-size: 15px; }
+  .nv-hero--full .nv-hstack .nv-btn3d-ic { width: 19px; height: 19px; }
+  .nv-hero--full .nv-ht > p { grid-row: 2; margin-top: 22px !important; position: relative; }
+  .nv-hero--full .nv-hstack > h1 { text-shadow: 0 0 16px rgba(203,211,185,1), 0 0 6px rgba(203,211,185,1), 0 0 2px rgba(203,211,185,1); }
   .nv-hero--full .nv-navtxt > a, .nv-hero--full .nv-navtxt > button { text-shadow: 0 0 10px rgba(203,211,185,1), 0 0 3px rgba(203,211,185,1) !important; }
 }
 
@@ -187,3 +189,10 @@
 .nvh-node { animation: nvh-node 2.2s ease-in-out infinite; }
 @keyframes nvh-node { 0%, 55% { opacity: .5; } 70% { opacity: 1; } 100% { opacity: .5; } }
 @media (prefers-reduced-motion: reduce) { .nvh-run, .nvh-flow, .nvh-beat, .nvh-tree, .nvh-node, .nvh-vein { animation: none; } .nvh-run, .nvh-vein { opacity: 0; } }
+
+/* Desktop: headline, picture, line, buttons (the wrapper only groups them for the phone's first screen) */
+@media (min-width: 821px) {
+  .nv-hero--full .nv-ht { display: flex; flex-direction: column; }
+  .nv-hstack { display: contents; }
+  .nv-hstack > h1 { order: 1; } .nv-hstack > .nvh { order: 2; } .nv-ht > p { order: 3; } .nv-hstack > .nv-btnrow { order: 4; }
+}
